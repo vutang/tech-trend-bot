@@ -5,7 +5,6 @@
     "https://bootlin.com/?p=21109": "2026-12-02T17:01:49.706687+00:00",
     "https://bootlin.com/?p=22138": "2026-12-07T02:53:25.162838+00:00",
     "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/": "2026-11-24T05:32:34.180065+00:00",
-    "https://developer.nvidia.com/blog/?p=121180": "2026-11-15T01:19:48.657238+00:00",
     "https://developer.nvidia.com/blog/?p=122184": "2026-12-07T02:53:25.162838+00:00",
     "https://developer.nvidia.com/blog/?p=125809": "2026-12-02T00:27:35.064072+00:00",
     "https://eclypsium.com/?p=18999": "2026-11-18T03:11:30.700802+00:00",
@@ -29,7 +28,6 @@
     "https://linuxgizmos.com/?p=100194": "2026-12-14T09:41:57.366771+00:00",
     "https://linuxgizmos.com/?p=98965": "2026-12-07T02:53:25.162838+00:00",
     "https://linuxgizmos.com/?p=98983": "2026-12-07T02:53:25.162838+00:00",
-    "https://linuxgizmos.com/?p=99862": "2026-11-15T01:19:48.657238+00:00",
     "https://linuxgizmos.com/?p=99878": "2026-11-16T01:23:59.141401+00:00",
     "https://linuxgizmos.com/?p=99960": "2026-11-22T01:37:28.130542+00:00",
     "https://linuxgizmos.com/?p=99972": "2026-11-23T01:58:59.446338+00:00",
@@ -62,6 +60,7 @@
     "https://lwn.net/Articles/1112004/": "2026-12-07T17:34:14.081172+00:00",
     "https://lwn.net/Articles/1112290/": "2026-12-08T17:15:49.628803+00:00",
     "https://lwn.net/Articles/1112689/": "2026-12-11T22:27:08.149940+00:00",
+    "https://lwn.net/Articles/1112695/": "2026-12-15T15:47:07.820214+00:00",
     "https://lwn.net/Articles/1112900/": "2026-12-13T09:18:00.475759+00:00",
     "https://lwn.net/Articles/1113853/": "2026-12-14T23:29:49.435309+00:00",
     "https://nickvsnetworking.com/?p=7915": "2026-11-21T13:44:30.058649+00:00",
@@ -113,13 +112,12 @@
     "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html": "2026-11-22T13:48:45.757130+00:00",
     "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html": "2026-11-17T04:12:42.219852+00:00",
     "https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html": "2026-11-16T14:02:56.215796+00:00",
-    "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html": "2026-11-15T12:58:38.751183+00:00",
     "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html": "2026-11-27T03:51:03.263031+00:00",
-    "https://thehackernews.com/2026/11/trezor-confirms-hidden-hardware.html": "2026-11-15T01:19:48.657238+00:00",
     "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html": "2026-11-23T16:30:34.139091+00:00",
     "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-09T19:30:00.660387+00:00",
     "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": "2026-12-08T17:15:49.628803+00:00",
     "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html": "2026-12-05T14:45:47.298542+00:00",
+    "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html": "2026-12-15T15:47:07.820214+00:00",
     "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html": "2026-12-13T09:18:00.475759+00:00",
     "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html": "2026-12-05T03:06:21.406582+00:00",
     "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": "2026-12-06T14:42:48.092793+00:00",
@@ -181,6 +179,8 @@
     "https://www.cnx-software.com/?p=181336": "2026-12-10T09:58:09.003092+00:00",
     "https://www.cnx-software.com/?p=181367": "2026-12-13T09:18:00.475759+00:00",
     "https://www.cnx-software.com/?p=181384": "2026-12-13T09:18:00.475759+00:00",
+    "https://www.cnx-software.com/?p=181409": "2026-12-15T15:47:07.820214+00:00",
+    "https://www.cnx-software.com/?p=181460": "2026-12-15T15:47:07.820214+00:00",
     "https://www.cnx-software.com/?p=181483": "2026-12-14T09:41:57.366771+00:00",
     "https://www.dpdk.org/?p=4458": "2026-11-24T16:28:10.327988+00:00",
     "https://www.dpdk.org/?p=4469": "2026-11-24T05:32:34.180065+00:00",
@@ -196,7 +196,6 @@
     "https://www.phoronix.com/news/AMD-MLIR-AIE-1.5": "2026-12-09T06:09:26.168823+00:00",
     "https://www.phoronix.com/news/AMD-More-GFX13-Mesa-27.0": "2026-12-10T09:58:09.003092+00:00",
     "https://www.phoronix.com/news/AMD-RDNA5-Linux-7.5-Initial": "2026-11-27T03:51:03.263031+00:00",
-    "https://www.phoronix.com/news/AMD-Root-Guest-ARG-Linux": "2026-11-15T12:58:38.751183+00:00",
     "https://www.phoronix.com/news/AMD-Rust-Deep-Into-GPU-Stack": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/AMD-Zen-6-FRED-Benefits": "2026-11-25T04:37:34.722916+00:00",
     "https://www.phoronix.com/news/AMDGPU-Linux-sysfs-APU": "2026-12-09T06:09:26.168823+00:00",
@@ -205,7 +204,6 @@
     "https://www.phoronix.com/news/Amazon-Linux-2027-Preview": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host": "2026-12-06T14:42:48.092793+00:00",
     "https://www.phoronix.com/news/Apple-A18-Pro-MacBook-Neo-Patch": "2026-12-07T02:53:25.162838+00:00",
-    "https://www.phoronix.com/news/Apple-M5-For-Linux-7.5": "2026-11-15T01:19:48.657238+00:00",
     "https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix": "2026-12-07T17:34:14.081172+00:00",
     "https://www.phoronix.com/news/Audacity-4.0-Released": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/Bcachefs-100p-Rust": "2026-12-12T21:04:08.562290+00:00",
@@ -223,7 +221,6 @@
     "https://www.phoronix.com/news/GCC-17-RISC-V-mtune-mcpu-native": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/GNOME-RFC-Process-Discussion": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/Gravity-Linux-Apple-M4": "2026-12-13T20:23:11.217709+00:00",
-    "https://www.phoronix.com/news/IBM-VMs-ARM64-On-s390": "2026-11-15T12:58:38.751183+00:00",
     "https://www.phoronix.com/news/Ikey-Doherty-Plans-Linux-Build": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/InputPlumber-0.79": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/Intel-Efficient-64-bit-e64-ANV": "2026-11-27T15:39:11.917902+00:00",
@@ -272,15 +269,16 @@
     "https://www.phoronix.com/news/Nouveau-Blackwell-Display-Fixes": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video": "2026-11-29T02:43:08.636507+00:00",
     "https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B": "2026-12-13T09:18:00.475759+00:00",
+    "https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake": "2026-12-15T15:47:07.820214+00:00",
     "https://www.phoronix.com/news/PoCL-7.2-Released": "2026-12-07T02:53:25.162838+00:00",
-    "https://www.phoronix.com/news/QEMU-VM-Memory-Tiering": "2026-11-15T01:19:48.657238+00:00",
     "https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0": "2026-12-13T20:23:11.217709+00:00",
+    "https://www.phoronix.com/news/RADV-VirtIO-More-2026-Perf": "2026-12-15T15:47:07.820214+00:00",
     "https://www.phoronix.com/news/RBRD-Rust-Linux-RAM-Driver": "2026-11-18T03:11:30.700802+00:00",
     "https://www.phoronix.com/news/RadeonSI-Radeon-Disable-Default": "2026-11-24T05:32:34.180065+00:00",
     "https://www.phoronix.com/news/Raspberry-Pi-4-Jumbo-Frames": "2026-12-14T23:29:49.435309+00:00",
-    "https://www.phoronix.com/news/Redox-OS-Golang-GIMP": "2026-11-15T01:19:48.657238+00:00",
     "https://www.phoronix.com/news/Redox-OS-November-2026": "2026-12-10T09:58:09.003092+00:00",
     "https://www.phoronix.com/news/Rust-WMI-Driver-Clevo-Laptops": "2026-11-23T01:58:59.446338+00:00",
+    "https://www.phoronix.com/news/Ryzen-AI-Dev-Platform-Linux-7.3": "2026-12-15T15:47:07.820214+00:00",
     "https://www.phoronix.com/news/Sashiko-0.9.6": "2026-12-04T06:25:20.002970+00:00",
     "https://www.phoronix.com/news/Snapdragon-X2E-USB4-Firmware": "2026-11-29T14:44:21.273702+00:00",
     "https://www.phoronix.com/news/SquashFS-AI-Patches": "2026-11-29T02:43:08.636507+00:00",
@@ -298,9 +296,7 @@
     "https://www.phoronix.com/review/amazon-linux-2027-benchmarks": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/review/amd-aocc-6-halo": "2026-12-07T17:34:14.081172+00:00",
     "https://www.phoronix.com/review/windows-ubuntu2610-strix-halo": "2026-11-20T02:39:50.793304+00:00",
-    "https://www.reddit.com/r/embedded/t3_1xw8via": "2026-11-15T01:19:48.657238+00:00",
     "https://www.reddit.com/r/embedded/t3_1xwjai5": "2026-11-16T01:23:59.141401+00:00",
-    "https://www.reddit.com/r/embedded/t3_1xwr8ch": "2026-11-15T12:58:38.751183+00:00",
     "https://www.reddit.com/r/embedded/t3_1xwrv08": "2026-11-16T01:23:59.141401+00:00",
     "https://www.reddit.com/r/embedded/t3_1xxh0gt": "2026-11-16T14:02:56.215796+00:00",
     "https://www.reddit.com/r/embedded/t3_1xxjd03": "2026-11-17T04:12:42.219852+00:00",
@@ -308,6 +304,7 @@
     "https://www.reddit.com/r/embedded/t3_1xxox2u": "2026-11-17T14:58:30.205439+00:00",
     "https://www.redhat.com/en/blog/333-3-year-roi-payback-under-6-months-forrester-total-economic-impact-red-hat-openshift": "2026-12-04T10:50:23.322877+00:00",
     "https://www.redhat.com/en/blog/automate-pqc-discovery-remediation-ansible": "2026-12-10T09:58:09.003092+00:00",
+    "https://www.redhat.com/en/blog/breaking-performance-barrier-openshift-virtualization-delivers-enterprise-grade-sql-server-performance": "2026-12-15T15:47:07.820214+00:00",
     "https://www.redhat.com/en/blog/digital-sovereignty-paradox-closing-gap-between-compliance-and-operational-resilience": "2026-11-25T04:37:34.722916+00:00",
     "https://www.redhat.com/en/blog/evaluation-gallery-curated-repeatable-model-evaluation": "2026-12-09T06:09:26.168823+00:00",
     "https://www.redhat.com/en/blog/expanding-your-migration-paths-whats-new-red-hats-migration-toolkit-virtualization-5": "2026-12-12T11:31:04.308309+00:00",
@@ -318,7 +315,6 @@
     "https://www.redhat.com/en/blog/futurum-research-study-why-97-percent-enterprise-it-teams-cannot-survive-cloud-cutoff": "2026-11-24T05:32:34.180065+00:00",
     "https://www.redhat.com/en/blog/how-red-hat-and-odine-unify-sovereign-telco-cloud-management": "2026-11-28T03:34:25.991968+00:00",
     "https://www.redhat.com/en/blog/how-write-standout-red-hat-summit-proposal": "2026-11-18T03:11:30.700802+00:00",
-    "https://www.redhat.com/en/blog/introducing-red-hat-cloud-extensions-sovereign-ai-clouds-your-own-infrastructure": "2026-11-15T01:19:48.657238+00:00",
     "https://www.redhat.com/en/blog/modernizing-virtualization-higher-education-how-automated-node-recovery-protects-data-integrity": "2026-12-07T02:53:25.162838+00:00",
     "https://www.redhat.com/en/blog/multi-tier-remediation-orchestration-moving-trusted-fixes-production": "2026-12-13T09:18:00.475759+00:00",
     "https://www.redhat.com/en/blog/open-telco-ai-teaching-otel-25-use-telecom-tools": "2026-11-21T02:51:34.761374+00:00",
@@ -336,7 +332,6 @@
     "oai:arXiv.org:2603.18604v2": "2026-11-21T02:51:34.761374+00:00",
     "oai:arXiv.org:2603.21466v3": "2026-11-18T14:37:51.704910+00:00",
     "oai:arXiv.org:2604.12961v2": "2026-11-24T05:32:34.180065+00:00",
-    "oai:arXiv.org:2604.17861v2": "2026-11-15T12:58:38.751183+00:00",
     "oai:arXiv.org:2605.00555v4": "2026-12-07T02:53:25.162838+00:00",
     "oai:arXiv.org:2605.07719v2": "2026-11-24T05:32:34.180065+00:00",
     "oai:arXiv.org:2605.22781v3": "2026-11-17T04:12:42.219852+00:00",
@@ -392,8 +387,6 @@
     "oai:arXiv.org:2609.14123v2": "2026-12-13T09:18:00.475759+00:00",
     "oai:arXiv.org:2609.28724v3": "2026-12-13T09:18:00.475759+00:00",
     "oai:arXiv.org:2609.40119v2": "2026-11-22T01:37:28.130542+00:00",
-    "oai:arXiv.org:2610.06900v2": "2026-11-15T01:19:48.657238+00:00",
-    "oai:arXiv.org:2610.13679v2": "2026-11-15T01:19:48.657238+00:00",
     "oai:arXiv.org:2610.35999v2": "2026-11-26T15:49:08.686470+00:00",
     "oai:arXiv.org:2611.04331v2": "2026-11-19T14:54:20.761013+00:00",
     "oai:arXiv.org:2611.06491v2": "2026-12-03T05:37:28.701688+00:00",
@@ -545,6 +538,8 @@
     "oai:arXiv.org:2612.17629v1": "2026-12-14T09:41:57.366771+00:00",
     "oai:arXiv.org:2612.18027v1": "2026-12-14T09:41:57.366771+00:00",
     "oai:arXiv.org:2612.18509v1": "2026-12-14T23:29:49.435309+00:00",
+    "oai:arXiv.org:2612.19044v1": "2026-12-15T15:47:07.820214+00:00",
+    "oai:arXiv.org:2612.19072v1": "2026-12-15T15:47:07.820214+00:00",
     "tag:blogger.com,1999:blog-1834236085756782640.post-1744404804421029613": "2026-12-08T17:15:49.628803+00:00",
     "tag:blogger.com,1999:blog-7068042310767317158.post-1117781433954426881": "2026-11-27T03:51:03.263031+00:00",
     "tag:github.com,2008:Repository/107505869/v1.16.2": "2026-12-07T02:53:25.162838+00:00",
@@ -566,6 +561,19 @@
         "title": "Security updates for Monday"
       },
       "first_seen": "2026-12-14T23:29:49.435309+00:00"
+    },
+    "https://lwn.net/Articles/1114185/": {
+      "entry": {
+        "category": "embedded",
+        "id": "https://lwn.net/Articles/1114185/",
+        "link": "https://lwn.net/Articles/1114185/",
+        "relevance": 3,
+        "source": "LWN.net Front Page",
+        "summary": "Alejandro Colomar has announced \na local-privilege escalation (LPE) vulnerability in shadow-utils when\nused with the AccountsService \nD-Bus service. \n\n \n I've released publicly shadow-utils versions: 4.20.5, 4.19.5, 4.18.1,\n4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1. Upgrade immediately if\nyou're using AccountsService (quite likely, these days), and consider\nupgrading soon if you're not. \n\n The bug that enables this LPE is decades old, so you can assume your\nversion of shadow-utils is vulnerable.",
+        "summary_vi": "Alejandro Colomar has announced \na local-privilege escalation (LPE) vulnerability in shadow-utils when\nused with the AccountsService \nD-Bus service. \n\n \n I've released publicly shadow-utils versions: ",
+        "title": "Local privilege escalation via AccountsService and shadow-utils"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
     },
     "https://www.cnx-software.com/?p=181463": {
       "entry": {
@@ -593,6 +601,19 @@
       },
       "first_seen": "2026-12-14T09:41:57.366771+00:00"
     },
+    "https://www.cnx-software.com/?p=181529": {
+      "entry": {
+        "category": "embedded",
+        "id": "https://www.cnx-software.com/?p=181529",
+        "link": "https://www.cnx-software.com/2026/12/15/orange-pi-4-pro-sbc-used-as-a-5w-network-connected-ai-accelerator/",
+        "relevance": 4,
+        "source": "CNX Software",
+        "summary": "Many Arm Linux SBCs come with an SoC featuring an AI accelerator for computer vision or LLM/VLM workloads, and implementations usually work in a standalone way with all processing happening on the board itself. But Jeremy Ray had another idea and decided to leverage the 3 TOPS NPU in the Allwinner A733 SoC by transforming its Orange Pi 4 Pro SBC into a low-power, network-connected AI accelerator, offloading processing of four concurrent RTSP video feeds using the YOLOv5s model. Jeremy could have added a graphics card to a PCIe slot in his workstation and used an AI cloud service. Instead, he selected a cheap Orange Pi 4 Pro SBC with 4GB of RAM, an active cooler, and a dedicated Gigabit Ethernet connection on his local network. The workstation supplies the workload, namely four concurrent RTSP video feeds encoded and streamed on the fly at 640 × 640 input resolution, while [...] \n The post Orange Pi 4 Pro SBC used as a ~5W network-connected AI accelerator appeared first on CNX Software - Embedded Systems News .",
+        "summary_vi": "Many Arm Linux SBCs come with an SoC featuring an AI accelerator for computer vision or LLM/VLM workloads, and implementations usually work in a standalone way with all processing happening on the boa",
+        "title": "Orange Pi 4 Pro SBC used as a ~5W network-connected AI accelerator"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
     "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16": {
       "entry": {
         "category": "embedded",
@@ -605,6 +626,19 @@
         "title": "AMD's FastFlowLM 1.0.16 Brings OGA-HIPEP To Linux For GPU Acceleration"
       },
       "first_seen": "2026-12-13T20:23:11.217709+00:00"
+    },
+    "https://www.phoronix.com/news/Go-Guidelines-For-Ai-LLMs": {
+      "entry": {
+        "category": "embedded",
+        "id": "https://www.phoronix.com/news/Go-Guidelines-For-Ai-LLMs",
+        "link": "https://www.phoronix.com/news/Go-Guidelines-For-Ai-LLMs",
+        "relevance": 3,
+        "source": "Phoronix",
+        "summary": "Google's Go programming language project has published new guidelines for contributing to this open-source project in the era of AI/LLMs...",
+        "summary_vi": "Google's Go programming language project has published new guidelines for contributing to this open-source project in the era of AI/LLMs...",
+        "title": "Go Lays Out New Guidelines For AI/LLM-Based Contributions"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
     },
     "https://www.phoronix.com/news/Intel-coretemp-New-Maintainers": {
       "entry": {
@@ -631,32 +665,6 @@
         "title": "PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code"
       },
       "first_seen": "2026-12-14T09:41:57.366771+00:00"
-    },
-    "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview": {
-      "entry": {
-        "category": "embedded",
-        "id": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
-        "link": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
-        "relevance": 3,
-        "source": "Phoronix",
-        "summary": "Canonical shared they are working to bring Post-Quantum Cryptography (PQC) support to the two year old Ubuntu 24.04 LTS. A personal package archive (PPA) is now available for testing the initial assets...",
-        "summary_vi": "Canonical is working to introduce Post-Quantum Cryptography (PQC)—security algorithms designed to withstand quantum computer attacks—to Ubuntu 24.04 LTS. A Personal Package Archive (PPA) is now available for users to test the initial PQC assets.",
-        "title": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS"
-      },
-      "first_seen": "2026-12-12T11:31:04.308309+00:00"
-    },
-    "https://www.phoronix.com/news/Windows-WSL-3.1-Released": {
-      "entry": {
-        "category": "embedded",
-        "id": "https://www.phoronix.com/news/Windows-WSL-3.1-Released",
-        "link": "https://www.phoronix.com/news/Windows-WSL-3.1-Released",
-        "relevance": 3,
-        "source": "Phoronix",
-        "summary": "Microsoft released WSL 3.1 on Friday as their newest feature update to Windows Subsystem for Linux...",
-        "summary_vi": "Microsoft has released WSL 3.1 as the latest feature update for Windows Subsystem for Linux, bringing various bug fixes and general system improvements.",
-        "title": "Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements"
-      },
-      "first_seen": "2026-12-12T11:31:04.308309+00:00"
     },
     "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite": {
       "entry": {
@@ -1346,6 +1354,383 @@
         "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators"
       },
       "first_seen": "2026-12-14T23:29:49.435309+00:00"
+    },
+    "oai:arXiv.org:2612.19041v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19041v1",
+        "link": "https://arxiv.org/abs/2612.19041",
+        "relevance": 4,
+        "source": "arXiv cs.NI (Computer Networking)",
+        "summary": "arXiv:2612.19041v1 Announce Type: new \nAbstract: The platooning of connected vehicles (CVs) is an effective method for traffic flow management in congested environments. However, the timely and reliable sharing of basic safety messages (BSMs) among platoon members is essential for ensuring both the safety and the efficiency of platooning operations. When CVs are connected through ad hoc networks, the timely delivery of BSMs is very challenging due to the randomness in medium access control (MAC) and may lead to collision, especially in congested networks. Specifically, IEEE 802.11p standard uses small contention windows (CWs) for high-priority messages to satisfy the low delay requirement of safety applications. However, small CWs further increase the collision probability. The proposed scheme dedicates each time slot to only one CV, and consequently, is collision-free. Since BSMs contain similar information of a CV, we adopt the age of information (AoI) as the performance metric. We derive mathematical expressions for the MAC delay and AoI of the collision-free scheme by proposing a two dimensional Markov model. We compare the performance of proposed scheme with IEEE 802.11p standard and another low-complexity random scheme. AoI, delay, and collision rate are evaluated by OPNET network simulator, which provides a realistic implementation scenario. Simulations results show that our collision-free scheme performs significantly better than IEEE 802.11p in congested networks. As an example, for a dense scenario where BSMs are generated every $10$ ms, AoI of collision-free scheme is about $50$ ms while those of IEEE 802.11p and random scheme are about $140$ and $150$ ms, respectively, which are assumed too high for safety consideratinos. Besides, the results show almost perfect match between mathematical derivations and results obtained by OPNET.",
+        "summary_vi": "arXiv:2612.19041v1 Announce Type: new \nAbstract: The platooning of connected vehicles (CVs) is an effective method for traffic flow management in congested environments. However, the timely and reliab",
+        "title": "A Collision-Free MAC Scheme for Improved Information Freshness in a Congested Platoon of Connected Vehicles"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19042v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19042v1",
+        "link": "https://arxiv.org/abs/2612.19042",
+        "relevance": 4,
+        "source": "arXiv cs.NI (Computer Networking)",
+        "summary": "arXiv:2612.19042v1 Announce Type: new \nAbstract: Most Starlink studies rely on owned dishes, browser extensions, or active terrestrial scans that outsiders cannot easily reproduce. We ask how much Starlink latency can be inferred from public RIPE Atlas built-in pings alone, and where this falls short. We use 897,949 samples from 122 probes on SpaceX AS14593 over 7 days, plus TLEs and a 42-entry corpus of disclosed Starlink-related entities (FCC earth stations, BGP-inferred peering/PoPs, IXP sites). We find: (1) median RTTs form four clusters near 23/42/71/125 ms; (2) d_pub (distance to the nearest disclosed entity) correlates moderately with RTT (Spearman rho_s = 0.40), yet the slowest cluster includes both remote probes (Marshall Is., Guam) and cases unexplained by distance (Mongolia, Iran, Jordan); (3) ~240 s sampling cannot resolve 15 s handovers from owned-dish studies. Limits: anycast root-DNS mixes Starlink and DNS routing; the public corpus is sparse outside NA/EU.",
+        "summary_vi": "arXiv:2612.19042v1 Announce Type: new \nAbstract: Most Starlink studies rely on owned dishes, browser extensions, or active terrestrial scans that outsiders cannot easily reproduce. We ask how much Sta",
+        "title": "Inferring Starlink Latency Structure from Public RIPE Atlas Measurements"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19043v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19043v1",
+        "link": "https://arxiv.org/abs/2612.19043",
+        "relevance": 4,
+        "source": "arXiv cs.NI (Computer Networking)",
+        "summary": "arXiv:2612.19043v1 Announce Type: new \nAbstract: Multi-layer computing power networks (CPNs) are emerging as important information infrastructures and potential revenue streams for network operators. They support the exponential growth in computing demand by integrating ubiquitous computing resources within their IP/optical multi-layer networks. The critical challenge here is making an efficient network slicing to share resources with tenants and simultaneously meet diverse SFC requirements. In this paper, we investigate a strategy for allocating slice resources among tenants with varying contributions. First, a contribution-weighted optimization (CWO) mechanism is introduced to hierarchically execute weighted optimization based on the contribution ratios of the tenants while fulfilling specific requirements. Second, an incremental request-oriented slice deployment framework, Once-For-All (OFA) is proposed to implement the CWO mechanism and dynamically construct slices by sequential decisions on the deployment of SFC requests. By applying an auxiliary cube (AC) to model the entire SFC deployment process in multi-layer CPNs, OFA enables the joint optimization of the deployment of all virtual nodes and links for each SFC. Furthermore, we utilize a deep reinforcement learning (DRL) agent to adaptively adjust the AC, accompanied by a heterogeneous graph attention network (HGAT) perceptron that distinguishes between rented and potential resources, thereby realizing the OFA-HGAT algorithm. Simulation results indicate that the proposed OFA-HGAT significantly benefits operators by reducing the contribution-weighted average power consumption by 21.2\\%, and enhancing the deployment performance for requests. Additionally, we show that OFA-HGAT exhibits robust generalization across various requests and networks.",
+        "summary_vi": "arXiv:2612.19043v1 Announce Type: new \nAbstract: Multi-layer computing power networks (CPNs) are emerging as important information infrastructures and potential revenue streams for network operators. ",
+        "title": "Self-Adaptive Auxiliary Cube for Multi-Tenant Slicing in Multi-Layer Computing Power Networks"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19045v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19045v1",
+        "link": "https://arxiv.org/abs/2612.19045",
+        "relevance": 4,
+        "source": "arXiv cs.PF (Performance)",
+        "summary": "arXiv:2612.19045v1 Announce Type: cross \nAbstract: Automotive E/E architectures are converging on centralized compute and service-oriented designs, making vehicle-cloud integration a practical necessity for software-defined vehicles. In this industry paper, we focus on deployability under current public-network conditions rather than idealized assumptions. We show that the central challenge is not basic connectivity, but the absence of explicit service-level agreements (SLAs) linking timing, authority, and fallback semantics across the vehicle-cloud boundary. A multi-day, real-world vehicle-cloud RPC latency study demonstrates that median performance supports non-critical offloading, while mobility-driven tail events routinely violate hard real-time constraints. To address this gap, we present an SLA-aware vehicle-cloud SOA with a deployable Cloud Adapter that enforces per-request deadlines, discards late results, triggers local fallbacks, and mediates control authority. Based on field observations, we derive practical integration boundaries and a staged offloading roadmap: non-authoritative advisory functions today, expanded support under MEC/QoS in the near term, and selective cooperative functions only under enforceable end-to-end SLAs.",
+        "summary_vi": "arXiv:2612.19045v1 Announce Type: cross \nAbstract: Automotive E/E architectures are converging on centralized compute and service-oriented designs, making vehicle-cloud integration a practical necessi",
+        "title": "SLA-Aware Cloud Integration in Software-Defined Vehicle E/E Architectures"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19052v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19052v1",
+        "link": "https://arxiv.org/abs/2612.19052",
+        "relevance": 3,
+        "source": "arXiv eess.SP (Signal Processing)",
+        "summary": "arXiv:2612.19052v1 Announce Type: new \nAbstract: Human--elephant conflict urges a need for reliable, long-range early warning systems. Though seismic signal-based elephant detection is a promising approach, conventional geophone-based systems are constrained by gain-dependent dynamic-range limitations, restricting reliable signal acquisition across varying elephant-to-sensor distances. This study proposes an Adaptive Geophone-Sensor Interface (AGSI) to address this issue using a saturation-aware adaptive gain control approach. The proposed AGSI supersedes a previously developed geophone-sensor interface by supporting adaptive front-end configuration for saturation-aware signal acquisition. The AGSI is supported by a Saturation Identification Model, which was developed to determine whether saturated seismic signal segments are associated with elephant footfall activity rather than non-elephant seismic disturbances. The \\hl{saturation identification model of the AGSI was evaluated} using time- and frequency-domain features that were extracted from real-world seismic data collected under controlled, natural habitat, and HEC-prone field conditions. Thresholding, linear discriminant analysis, and linear support vector machine models were evaluated using stratified five-fold cross-validation. The best-performing model, a linear support vector machine using the four most significant features, achieved an accuracy of 97.05\\% and a macro F1 score of 0.947.",
+        "summary_vi": "arXiv:2612.19052v1 Announce Type: new \nAbstract: Human--elephant conflict urges a need for reliable, long-range early warning systems. Though seismic signal-based elephant detection is a promising app",
+        "title": "A Saturation-aware Model for Adaptive Gain Control in Seismic Signal-based Elephant Detection"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19056v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19056v1",
+        "link": "https://arxiv.org/abs/2612.19056",
+        "relevance": 3,
+        "source": "arXiv eess.SP (Signal Processing)",
+        "summary": "arXiv:2612.19056v1 Announce Type: new \nAbstract: Clinical biosignals such as ECG, PPG, and EEG are increasingly acquired as hours-long streams from bedside monitors and wearables, yet existing analysis pipelines almost universally operate on isolated short windows of around 10 seconds and cannot process the long, irregular, frequently interrupted signals. We introduce BioLT, a streaming decoder-only framework for long-context biosignal modeling that turns any window-level feature extractor or pretrained biosignal foundation model into a streaming model. BioLT combines (i) a discontinuity-aware encoding that exposes the inter-window elapsed time as an explicit input channel, so that the decoder can learn to model these gaps as clinically meaningful information, and (ii) a fixed-size compressed memory bank supervised with cumulative summary statistics, which keeps both training and inference linear in the recording length while preserving long-range context. We evaluate on CPSC-2021, VitalDB, MC-MED, and CHB-MIT for arrhythmia, sepsis, and seizure detection and for forecasting up to 20 minutes ahead, using domain features and embeddings from six biosignal foundation models. Across 21 dataset-feature settings, BioLT achieves the highest detection AUROC in 15 and the highest 20-minute forecasting AUROC in 13 settings, and shows consistent performance gains over state-of-the-art snapshot foundation-model embeddings. These highlight the importance of modeling how streaming biosignal representations evolve over time, beyond improving window-level representations alone.",
+        "summary_vi": "arXiv:2612.19056v1 Announce Type: new \nAbstract: Clinical biosignals such as ECG, PPG, and EEG are increasingly acquired as hours-long streams from bedside monitors and wearables, yet existing analysi",
+        "title": "BioLT: Streaming Biosignal Modeling"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19071v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19071v1",
+        "link": "https://arxiv.org/abs/2612.19071",
+        "relevance": 3,
+        "source": "arXiv cs.DC (Distributed and Parallel Computing)",
+        "summary": "arXiv:2612.19071v1 Announce Type: new \nAbstract: Agent teams exchange plans and configurations through relays, brokers, caches, and wireless links they do not control. A signature shows a receiver who produced an artifact and that no byte changed, but not whether it has since been replaced. We study selective rollback, a network-only attack in which an intermediary suppresses a replacement and leaves its validly signed predecessor visible, so benign agents act on superseded state without seeing a forgery, duplicate, or sequence gap. For context, we find that in paired replay of model-generated configurations for 20 held-out tasks from four networking projects, withholding the replacement raises incorrect actions from 1 to 16 tasks, and the other four old artifacts already have correct action fields. Thus, we ask what a receiver must learn before acting, from whom, and at what communication cost. We prove that no rule based only on delivered history can avoid every stale action without refusing current ones. Motivated by this, we propose FreshCheck : just before a consequential action, a nonce-bound query asks the honest state owner whether the artifact's requirement version is current, without requiring a central artifact server. The check bounds how long a promoted artifact may have been superseded. Our experiments show that FreshCheck matches the full completion of a central synchronization server kept beside direct agent-to-agent delivery, using less than 50% of its synchronization bytes (compressed messages, no background load or interruption).",
+        "summary_vi": "arXiv:2612.19071v1 Announce Type: new \nAbstract: Agent teams exchange plans and configurations through relays, brokers, caches, and wireless links they do not control. A signature shows a receiver who",
+        "title": "Signed but Stale: Selective-Rollback Attacks on Benign Distributed Agent Teams"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19167v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19167v1",
+        "link": "https://arxiv.org/abs/2612.19167",
+        "relevance": 4,
+        "source": "arXiv cs.AR (Computer Architecture)",
+        "summary": "arXiv:2612.19167v1 Announce Type: new \nAbstract: Blackwell GPUs keep tensor-core accumulators in a new Tensor Memory (TMEM), and every result passes through registers before it can be written to global memory. We ask both when this path limits a complete ML kernel and when a kernel measured in isolation predicts its speed during inference. We studied the B200, GB200, B300 and GB300 with instruction-level probes, in addition to controlling kernel experiments and replays with the GEMM kernels of the serving engine. On all four parts the measurements fit one TMEM transfer rate of 256 B/cycle per SM sub-partition. In B200 FP8 GEMMs with a long reduction dimension K, a 1-SM tile and direct stores, a widening of the loads from epilogue width N=32 to 128 changes run time by less than 0.2%. With short K, a wider load helps on two tested nodes, but a TMEM-based selector that is fixed before testing does not consistently beat three baselines. Staging the output through shared memory cuts prefill time by 8-12% on a controlled 1-SM tile and by 0.3-2.4% on the 2-SM tile that matches the library's speed. The execution context also changes how much low precision helps. For example, on the B200, replaying the projection GEMMs of a Llama-3.1-8B decode step lowers the NVFP4-over-BF16 speedup from 3.19x to 2.30x, and GEMMs timed inside the profiled serving engine give 2.21x. Subtracting flush-only time from call-plus-flush time does not reproduce GEMM timings with weights cycled through a deployment-sized working set. However, lowering the locked SM clock also reduces B200's L2 bandwidth proportionally. Low-precision benchmarks should therefore reproduce the working set and the clock that a kernel will see in deployment.",
+        "summary_vi": "arXiv:2612.19167v1 Announce Type: new \nAbstract: Blackwell GPUs keep tensor-core accumulators in a new Tensor Memory (TMEM), and every result passes through registers before it can be written to globa",
+        "title": "Dissecting NVIDIA Blackwell: Tensor Memory And The Limits Of Isolated Kernel Benchmarks"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19170v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19170v1",
+        "link": "https://arxiv.org/abs/2612.19170",
+        "relevance": 4,
+        "source": "arXiv cs.AR (Computer Architecture)",
+        "summary": "arXiv:2612.19170v1 Announce Type: new \nAbstract: Code agents are increasingly used to generate architecture-specific code such as GPU kernels and SIMD implementations. However, their effectiveness is limited by the insufficient hardware knowledge encoded in foundation models. In these scenarios, foundation models frequently fabricate hardware properties when making hardware claims, while existing compiler- or unit-test-based approaches may fail to detect such errors, as incorrect hardware claims may neither violate compilation rules nor trigger observable failures under testing. Consequently, such claims are often discovered only after subsequent code generation has been built upon them, leading to costly but unnecessary token consumption during self-evolving repair.\n We observe that, unlike software bugs that require iterative refinement, hardware-related errors can be efficiently addressed through timely input of verified hardware knowledge into the claims. However, retrieval-augmented generation (RAG) is often triggered reactively after failures occur, and its queries can be guided by hallucinated assumptions, resulting in untimely and inefficient knowledge input. We first propose Hardware Hallucination, a systematic categorization of hardware-related agentic hallucinations, enabling efficient identification and retrieval of relevant hardware facts. Based on this, we propose Selective Fact Grounding (SFG), which monitors the agent workflow, selects high-risk hardware claims by measured risk, and injects verified hardware knowledge when it detects a conflict, reducing the erroneous claims that propagate into subsequent code and thereby reducing token consumption. Evaluations on Claude Code with multiple state-of-the-art foundation models show that SFG achieves up to 76.3% reduction of token consumption relative to test-and-fix, at comparable pass rates and with no significant speedup difference on jointly passed tasks.",
+        "summary_vi": "arXiv:2612.19170v1 Announce Type: new \nAbstract: Code agents are increasingly used to generate architecture-specific code such as GPU kernels and SIMD implementations. However, their effectiveness is ",
+        "title": "Hardware Hallucinations: When Code Agents Fabricate Hardware Facts"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19178v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19178v1",
+        "link": "https://arxiv.org/abs/2612.19178",
+        "relevance": 3,
+        "source": "arXiv cs.AR (Computer Architecture)",
+        "summary": "arXiv:2612.19178v1 Announce Type: new \nAbstract: In NVIDIA's NVFP4 format, every sixteen four-bit weights share an eight-bit scale. These scales can occupy several gigabytes on one inference GPU. We study how much of this memory a serving runtime can recover for its key-value (KV) cache. On a Flash-Next mixture-of-experts (MoE) checkpoint, a four-bit range code with exact literal escapes reduced 7.03 GiB of routed-expert scales to 3.87 GiB. The loader verifies the reconstructed FP8 bytes before releasing the prepared scale allocations. Two gate/up layouts had identical encoded size, yet changing their storage order and staging code reduced a 24-row expert-layer call from 680 to 328 microseconds. On one RTX PRO 6000, two cold-prompt replays achieved 2.25 and 2.02 times the scheduler prefill throughput of whole-layer expansion when the prefill kernels reconstructed tiles directly. The GPU KV pool grew from 1,134,720 tokens in the uncompressed release to 1,321,280 with packed scales, then to 1,336,128 after releasing startup scratch (+201,408 tokens, 17.75 percent). Mean decode throughput was 3.5 percent below the release at one request and 2.3 percent below at six. Time to first token in that comparison rose from 4.79 to 6.12 seconds at 63,906 tokens and from 46.73 to 53.43 seconds at 489,921 tokens.",
+        "summary_vi": "arXiv:2612.19178v1 Announce Type: new \nAbstract: In NVIDIA's NVFP4 format, every sixteen four-bit weights share an eight-bit scale. These scales can occupy several gigabytes on one inference GPU. We s",
+        "title": "Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19180v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19180v1",
+        "link": "https://arxiv.org/abs/2612.19180",
+        "relevance": 4,
+        "source": "arXiv cs.AR (Computer Architecture)",
+        "summary": "arXiv:2612.19180v1 Announce Type: new \nAbstract: Mixture-of-Experts Vision Transformers (MoE-ViTs) improve model capacity by sparsely routing tokens to selected experts, but the resulting dynamic token-to-expert assignment introduces irregular workloads that are difficult to execute efficiently on FPGA accelerators. Existing MoE optimization methods are largely developed for decoder-style Transformers, where expert invocation frequency is closely tied to off-chip loading cost. In contrast, encoder-style MoE-ViTs process tokens in parallel and exhibit a fundamentally different execution pattern, making frequency-driven optimization insufficient for jointly capturing quantization sensitivity and hardware cost. In this paper, we propose CoQMoE-FS, a full-stack FPGA acceleration framework for encoder-style MoE-ViTs. On the algorithm side, we build a reparameterization-based post-training quantization pipeline, introduce an expert-wise hybrid sensitivity metric for mixed-precision expert quantization, and further develop a confidence-aware dynamic Top-1/Top-2 routing policy. On the hardware side, we design an Expert-Centric Scheduling (ECS) strategy with a decoupled accelerator architecture, featuring expert-batched execution, fused streaming attention, and hardware-friendly low-bit execution support. As a complete co-designed system, under the MoE-ViT workload, CoQMoE-FS achieves up to 29.8 GOPS/W on U280 and 38.639 GOPS/W on ZCU102, delivering 1.54x-3.25x higher energy efficiency than GPU baselines and 7.99x over prior accelerators. On top of this full-stack baseline, the mixed-precision and dynamic-routing extensions further reduce the MoE workload by about 30% with less than 5% accuracy degradation. Our implementation will be open-sourced.",
+        "summary_vi": "arXiv:2612.19180v1 Announce Type: new \nAbstract: Mixture-of-Experts Vision Transformers (MoE-ViTs) improve model capacity by sparsely routing tokens to selected experts, but the resulting dynamic toke",
+        "title": "CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19429v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19429v1",
+        "link": "https://arxiv.org/abs/2612.19429",
+        "relevance": 3,
+        "source": "arXiv cs.PL (Programming Languages)",
+        "summary": "arXiv:2612.19429v1 Announce Type: new \nAbstract: Graphs are widely used across many domains, yet modern graph analytics libraries and DSLs often force a tradeoff between code complexity and performance. This tradeoff stems from the difficulty of expressing graph algorithms declaratively without sacrificing performance. We introduce GLAM, a declarative DSL for graph algorithms built around simple control-flow constructs and einsums. GLAM implements three novel graph algorithm optimizations as compiler transformations: active sets, push-pull, and $\\Delta$-stepping, and shows that they can be applied across algorithms. In our evaluation, GLAM uses 5.5$\\times$ fewer lines of code while achieving performance competitive with state-of-the-art graph analytics kernels.",
+        "summary_vi": "arXiv:2612.19429v1 Announce Type: new \nAbstract: Graphs are widely used across many domains, yet modern graph analytics libraries and DSLs often force a tradeoff between code complexity and performanc",
+        "title": "GLAM: Graph Language for Algebraic Manipulation"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19468v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19468v1",
+        "link": "https://arxiv.org/abs/2612.19468",
+        "relevance": 4,
+        "source": "arXiv cs.OS (Operating Systems)",
+        "summary": "arXiv:2612.19468v1 Announce Type: new \nAbstract: A Physical AI system executes deadline-based pipelines, where missing deadlines might lead to task failure. On a heterogeneous CPU-GPU system shared with other workloads, scheduling decides whether a pipeline meets its deadline. Protecting every pipeline poses two key challenges. First, the deadline of a pipeline depends on the robot, the task, and the scene, yet existing deadline-aware schedulers require the developer to set it manually. Second, enforcing a deadline requires coordination, yet CPU and GPU schedulers work independently and rely on fixed priorities, which favor one pipeline over the others. We propose Phoenix, the first cooperative CPU-GPU scheduler that automatically discovers deadlines offline and enforces them online. Phoenix employs two key ideas. First, it pauses the processes of each pipeline in simulation and finds the largest injected pause that preserves task success. Because an injected pause costs at least as much task success as a co-running workload that causes the same delay, Phoenix profiles each pipeline only once. Second, it replaces priority with per-pipeline slack: online, a deadline manager uses this slack to prioritize pipeline threads on the CPU, throttle memory-intensive best-effort threads, and defer best-effort GPU kernels. Phoenix is applicable to a heterogeneous CPU-GPU system on a robot, on an edge server, or in the cloud. Without loss of generality, we evaluate Phoenix on an edge server that runs simulated robotic tasks with vision-language-action (VLA), simultaneous localization and mapping (SLAM), and best-effort workloads. Phoenix reduces late or dropped SLAM frames from 40-44% (fixed VLA priority) to 1.8-2.0%, and raises task success from 86.7% (fixed SLAM priority) to 95.5%. Discovered deadlines lead to the same task success as manually set ones. Phoenix requires no changes to the OS kernel, the GPU driver, or the robotics framework.",
+        "summary_vi": "arXiv:2612.19468v1 Announce Type: new \nAbstract: A Physical AI system executes deadline-based pipelines, where missing deadlines might lead to task failure. On a heterogeneous CPU-GPU system shared wi",
+        "title": "Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19534v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19534v1",
+        "link": "https://arxiv.org/abs/2612.19534",
+        "relevance": 4,
+        "source": "arXiv eess.SP (Signal Processing)",
+        "summary": "arXiv:2612.19534v1 Announce Type: new \nAbstract: Global navigation satellite system (GNSS) radio-frequency interference (RFI), including jamming and spoofing, has become an increasing threat, creating a need for reliable situational awareness. Power-based localization with low-cost GNSS receivers offers a scalable monitoring approach, but receiver-dependent power biases can significantly degrade localization accuracy. This letter proposes a lightweight pre-localization receiver screening method for power-based GNSS RFI localization in standoff monitoring scenarios where a conservative lower bound on the RFI source-to-network distance is available. Using this distance bound, we derive geometry-induced differential received signal strength bounds and propagate them to receiver-level thresholds through a sparse receiver graph. Receivers whose relative power deviations exceed these thresholds are excluded before localization. Experiments with real Jammertest 2025 GNSS RFI measurements demonstrate improved 3-D localization accuracy over the considered baselines in the evaluated scenarios. The screening step incurs negligible computational overhead, providing a pre-localization front end for GNSS RFI monitoring deployments with a known standoff-distance constraint.",
+        "summary_vi": "arXiv:2612.19534v1 Announce Type: new \nAbstract: Global navigation satellite system (GNSS) radio-frequency interference (RFI), including jamming and spoofing, has become an increasing threat, creating",
+        "title": "Lightweight Receiver Screening for Power-Based GNSS RFI Localization With Low-Cost Receiver Networks"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19598v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19598v1",
+        "link": "https://arxiv.org/abs/2612.19598",
+        "relevance": 4,
+        "source": "arXiv cs.AR (Computer Architecture)",
+        "summary": "arXiv:2612.19598v1 Announce Type: new \nAbstract: Power limits often constrain GPU performance. Temporal dynamic voltage and frequency scaling (DVFS) adjusts a single shared voltage and clock across all cores over time, so power throttling affects all concurrent kernels. Spatiotemporal DVFS gives groups of cores independent voltages and frequencies, allowing a GPU to devote more power to work that determines completion time. We present D\\'edale-Sim, an event-driven simulator for exploring when temporal and spatiotemporal DVFS can save energy or improve performance on a single GPU. Using microbenchmarks and one kernel profile per workload, D\\'edale-Sim predicts the power and latency of concurrent kernels. It simulates how each domain's voltage and frequency change over time as the power controller responds to board power, including voltage regulator losses and temperature-dependent leakage. As new operating points take effect, it updates kernel progress and power draw, accounting for clock transition delays and contention in the shared memory system. We validate D\\'edale-Sim against measurement on NVIDIA Ampere, Hopper, and Blackwell GPUs. Its mean absolute errors in time and energy are 7.6-11.1% for single kernels, 1.6-3.5% for concurrent kernels, and 2.7-3.0% for multi-GPU training steps. We then use D\\'edale-Sim to evaluate spatiotemporal DVFS in three scenarios: distributed training, large language model serving with chunked prefill, and multi-tenant serving. Without slowing critical work, D\\'edale-Sim predicts that independent domains save 11.6%, 9.8%, and 17.6% of the energy on average in these scenarios on an A100, and 8.2% on an end-to-end training step. Exploring domain granularity, we find that one domain per graphics processing cluster (GPC), the GPU's existing core cluster, is the sweet spot: seven such domains occupy less than 0.7% of an A100 die, whereas finer domains add area and power for almost no further saving.",
+        "summary_vi": "arXiv:2612.19598v1 Announce Type: new \nAbstract: Power limits often constrain GPU performance. Temporal dynamic voltage and frequency scaling (DVFS) adjusts a single shared voltage and clock across al",
+        "title": "D\\'edale: Exploring Spatiotemporal DVFS for Concurrent Workloads on Power-Limited GPUs"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19616v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19616v1",
+        "link": "https://arxiv.org/abs/2612.19616",
+        "relevance": 4,
+        "source": "arXiv cs.DC (Distributed and Parallel Computing)",
+        "summary": "arXiv:2612.19616v1 Announce Type: new \nAbstract: Consolidating latency-sensitive (LS) inference alongside best-effort (BE) batch workloads on one GPU cuts infrastructure cost only if SM capacity adjusts to demand spikes within seconds and one tenant's CUDA faults never disrupt peers. Existing NVIDIA primitives force a binary trade-off: dynamic multiplexing places clients inside one shared failure domain, whereas spatial partitioning locks SM splits permanently.\n This conflict arises because CUDA contexts couple resource ownership with execution fate. We present LegoMPS, a transparent GPU-sharing system built on split-context execution: each application preserves a private non-MPS host context for buffers and handles, while kernels execute inside replaceable executor contexts spanning pre-warmed SP-MPS tiers. Reallocating SMs becomes zero-copy user-space routing across tiers without GPU-kernel edits, needing at most a minimal ( < 10 LOC) host SLO hook for burst-aware scheduling. To eliminate RPC overhead and per-tier code duplication, LegoMPS writes packets directly to exported executor queues, shares one globals heap beside a single read-only instruction buffer across tiers, and coordinates transitions via two-phase drains. To close escaping faults, LegoMPS applies load-time SASS sealing, separates DMA copy queues, extends nvidia-uvm across Open-Module GPUs, and pairs executors with raw-syscall guardians.\n On A100, LegoMPS tracks native CUDA Graphs within 1% and runs eager PyTorch at 0.91-1.01x native (versus 1.28-3.57x forwarding over legacy-cuDNN native, up to 5.71x default native), holding code memory flat across tiers. Untuned dynamic routing sustains 95.7-98.5% burst SLO attainment, while live inference survives 18/18 faults and kills on each of A100, RTX 4500 Ada, and RTX 3090 with zero corrupted outputs.",
+        "summary_vi": "arXiv:2612.19616v1 Announce Type: new \nAbstract: Consolidating latency-sensitive (LS) inference alongside best-effort (BE) batch workloads on one GPU cuts infrastructure cost only if SM capacity adjus",
+        "title": "LegoMPS: Transparent Multi-Tenant GPU Sharing with CUDA-Error Isolation and Elastic Resource Reallocation"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19713v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19713v1",
+        "link": "https://arxiv.org/abs/2612.19713",
+        "relevance": 4,
+        "source": "arXiv cs.PL (Programming Languages)",
+        "summary": "arXiv:2612.19713v1 Announce Type: new \nAbstract: Certified compilers have long traded performance for soundness, lagging behind mainstream unverified optimizers such as Clang/LLVM. As agentic coding and theorem-proving workflows lower verification costs, we revisit whether this gap is inherent to formal verification or a byproduct of engineering effort and compiler architecture.\n We present VessaCC, a certified C compiler built on a Lean port of CompCert~3.17 around VESSA (Verified Explicit SSA), a typed SSA intermediate representation replacing CompCert's CminorSel and RTLgen stages and lowering directly to physical RTL. Developed through agentic corpus-guided IR design across 13 specification revisions, VESSA balances near one-to-one structural alignment with LLVM IR against CompCert semantic and backend compatibility. This alignment enables an agentic delta refinement framework that mass-migrates and proves LLVM O1 optimization passes by iteratively enhancing strawman passes from side-by-side IR divergences. VessaCC delivers machine-checked backward simulations from decoded CompCert C to assembly. Across 209 CompCert and LLVM C workloads on x86-64, VessaCC -O1 achieves a $1.58\\times$ geometric-mean speedup and $2.06\\times$ P90 speedup over CompCert~3.17 ($1.105\\times$ Clang~20.1.0 -O1 runtime). When holding the backend fixed, VessaCC -O1 achieves $0.989\\times$ imported LLVM O1 IR, demonstrating near parity with LLVM~O1's middle-end optimizations.",
+        "summary_vi": "arXiv:2612.19713v1 Announce Type: new \nAbstract: Certified compilers have long traded performance for soundness, lagging behind mainstream unverified optimizers such as Clang/LLVM. As agentic coding a",
+        "title": "No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19757v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19757v1",
+        "link": "https://arxiv.org/abs/2612.19757",
+        "relevance": 3,
+        "source": "arXiv cs.DC (Distributed and Parallel Computing)",
+        "summary": "arXiv:2612.19757v1 Announce Type: new \nAbstract: Place-transition nets (PTNs) have become widespread as a graphical language for concurrent programming, especially for embedded applications, and also as models of machine-learning processes in AI, which creates a demand for fast simulation methods on MCPUs, GPUs, microcontrollers, and FPGAs. We introduce the concept of PTN invariance with respect to their execution and establish invariance for a series of models in computing and AI. We specify the optimal simulation task and propose quasi-optimal solutions to it. For the combined multiple (Sleptsov) and maximal (Salwicki) firing strategy (Sleptsov-Salwicki), we propose an incremental algorithm of linear time complexity, which yields a considerable speed-up of computations (up to several thousand times), as confirmed by benchmarks. The influence of parallel processing, with OpenMP on MCPUs and with CUDA on GPUs, has been investigated, revealing an additional speed-up of 5-10 times.",
+        "summary_vi": "arXiv:2612.19757v1 Announce Type: new \nAbstract: Place-transition nets (PTNs) have become widespread as a graphical language for concurrent programming, especially for embedded applications, and also ",
+        "title": "Combining multiple and maximal firing strategies to speed-up simulation of place-transition nets in computing and AI"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19763v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19763v1",
+        "link": "https://arxiv.org/abs/2612.19763",
+        "relevance": 3,
+        "source": "arXiv cs.PL (Programming Languages)",
+        "summary": "arXiv:2612.19763v1 Announce Type: new \nAbstract: AI agents are increasingly able to reason about code, and in particular to find logical proofs. Such proofs can establish that a program meets its specification for every input, which is stronger than any amount of testing. We describe Leanified Hoare Logic (LHL), a minimal embedding of the most fundamental theory of code proof into the Lean proof assistant, where the kernel checks every proof against the operational semantics of the language, and the agent is an untrusted helper. We ask which deductive proof method makes the agent's job easiest, and report initial experiments on four methods (operational semantics, Hoare logic, weakest preconditions, verification-condition generation) over three benchmark families. AI-assisted code proof is still in its early days: we share this research so that the community can build on it and challenge it.",
+        "summary_vi": "arXiv:2612.19763v1 Announce Type: new \nAbstract: AI agents are increasingly able to reason about code, and in particular to find logical proofs. Such proofs can establish that a program meets its spec",
+        "title": "Leanified Hoare Logic"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19820v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19820v1",
+        "link": "https://arxiv.org/abs/2612.19820",
+        "relevance": 4,
+        "source": "arXiv cs.DC (Distributed and Parallel Computing)",
+        "summary": "arXiv:2612.19820v1 Announce Type: new \nAbstract: Agentic workflows run as DAGs of dependent LLM calls, increasingly on a single on-device GPU where only a handful of calls are active at once and speculative decoding turns idle compute into lower latency. Existing systems size its key knob, the per-step verification budget, locally -- per call or per batch -- for token throughput or per-request latency. On a workflow this is the wrong objective: a join waits for its slowest branch, and co-running workflows that share every decoding step suffer unequal slowdowns or lose their priority. Serving workflow-level goals is hard because they are defined over whole workflows while budgets are committed every decoding step: scoring an allocation forward would mean knowing which branch turns out critical and searching every later step. We present SpecSched, a speculation control plane that solves this backwards: it asks what one more verified token is worth to the serving objective and propagates that worth back to the decision at hand. The resulting score, a candidate's marginal workflow benefit, is global in meaning yet evaluated within the current step, and the objective enters only as chain-rule weights, so one greedy allocator serves completion time, priority, and fairness. Built on llama.cpp, SpecSched shortens mean workflow completion time by 1.22x-1.24x over EAGLE-3 on RTX 5090 and DGX Spark, comes within 4.8% of a hindsight-optimal schedule, and cuts high-priority and worst-case slowdowns by up to 54% and 48%.",
+        "summary_vi": "arXiv:2612.19820v1 Announce Type: new \nAbstract: Agentic workflows run as DAGs of dependent LLM calls, increasingly on a single on-device GPU where only a handful of calls are active at once and specu",
+        "title": "SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.19911v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.19911v1",
+        "link": "https://arxiv.org/abs/2612.19911",
+        "relevance": 3,
+        "source": "arXiv cs.PF (Performance)",
+        "summary": "arXiv:2612.19911v1 Announce Type: cross \nAbstract: Consumer laptops can now keep a small and a large language model resident on one GPU, but answering every request with the large model costs 4.6 times more energy. Routers that pick the model from the prompt barely help: across five benchmarks they gain less than 0.6 points over random routing, because for two models of the same family the prompt says little about which model is needed. We present CG-DIS, a confidence-gated dynamic inference system that lets the small model answer first and escalates only when its probability for its own answer falls below a calibrated gate, with no router model and no extra memory. We prove that at a fixed escalation budget only the ranking of the gate signal matters, give a two-measurement energy model that predicts the measured saving to within one point, and replace brittle temperature thresholds with a battery- and thermal-aware controller with hysteresis. In a prospective test on an RTX 5060 laptop with Qwen2.5-1.5B and -7B, on 4,000 questions unseen during calibration and with GPU energy measured through NVML, CG-DIS keeps 60.3% of requests on the small model, cuts energy by 40.8% and answers 45% faster for 2.9 points of accuracy. It is 2.4-3.6 points more accurate than prompt routers, including RouteLLM-BERT ($p < 10^{-6}$), and spends 43 J per additional correct answer against 61-79 J.",
+        "summary_vi": "arXiv:2612.19911v1 Announce Type: cross \nAbstract: Consumer laptops can now keep a small and a large language model resident on one GPU, but answering every request with the large model costs 4.6 time",
+        "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.20049v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.20049v1",
+        "link": "https://arxiv.org/abs/2612.20049",
+        "relevance": 3,
+        "source": "arXiv cs.OS (Operating Systems)",
+        "summary": "arXiv:2612.20049v1 Announce Type: new \nAbstract: Artificial intelligence (AI)-driven code evolution is increasingly used to automate the process of improving systems, but current methods are not well suited to the realities of systems optimization. In particular, systems evaluations are expensive and noisy. Performance can vary significantly between repeated runs on the same machine, across workloads, and across nominally identical machines. This variability only increases as current methods attempt to distribute evaluations across machines. Current frameworks do not reliably repeat evaluations, which allows lucky or machine-specific measurements to promote programs that later regress. We present FINCH, a variability and cost aware sampling and search strategy for automated systems optimization. FINCH models how each measurement depends on the program, the machine, and the workload, and splits its evaluation budget between remeasuring existing programs and generating new programs.\n We integrate FINCH into Darwin and ShinkaEvolve, two evolutionary search frameworks, and evaluate its ability to find generalizable performance improvements across 5 open-source production systems. On systems with high measurement variability, FINCH's improvements are 1.9 to 5.8 times those of distributed search with the same budget. On low-variability systems, where existing policies perform well, it roughly matches or slightly beats the best search baseline.",
+        "summary_vi": "arXiv:2612.20049v1 Announce Type: new \nAbstract: Artificial intelligence (AI)-driven code evolution is increasingly used to automate the process of improving systems, but current methods are not well ",
+        "title": "Marlin: Adaptive Sampling for Systems Optimization"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.20339v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.20339v1",
+        "link": "https://arxiv.org/abs/2612.20339",
+        "relevance": 4,
+        "source": "arXiv cs.OS (Operating Systems)",
+        "summary": "arXiv:2612.20339v1 Announce Type: new \nAbstract: An agent can write and run code over private data, saves successful scripts as skills, and call a hosted services using a secret key. A single poisoned input can turn this workflow against its owner: generated code may upload private data under an attacker's key, persist a malicious skill, or race the sandbox charged with containing it. Containment must hold even when the model is steered. We present SBX, an unprivileged Linux process sandbox for self-evolving agents. SBX combines Landlock, seccomp with staged writes and proxy-side credential injection. Its central challenge is a TOCTOU race in user notification: after a supervisor checks pointer arguments and permits a syscall to continue, the kernel may reread attacker-modified memory. SBX follows a mediation discipline: decide on a supervisor-owned copy, execute network calls and file opens on the worker's behalf, and continue only where Landlock or a sandbox-wide ptrace freeze protects the kernel's reread. We evaluate SBX with adversarial race harnesses. A check-then-continue baseline allowed 25,108 of 100,000 racing connections to reach forbidden destinations and 2,237 of 9,000 racing execs to execute forbidden arguments. SBX blocked every tested thread-based attack. We also test credential injection against malicious uploads, revocation of network and file authority, and rollback of staged skill changes without ptrace. SBX starts in a median 1.62 ms, compared with 191 ms for a Docker container. An authority model identifies the conditions for these guarantees and where process confinement must be complemented by agent-level state and effect control.",
+        "summary_vi": "arXiv:2612.20339v1 Announce Type: new \nAbstract: An agent can write and run code over private data, saves successful scripts as skills, and call a hosted services using a secret key. A single poisoned",
+        "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.20495v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.20495v1",
+        "link": "https://arxiv.org/abs/2612.20495",
+        "relevance": 3,
+        "source": "arXiv cs.PF (Performance)",
+        "summary": "arXiv:2612.20495v1 Announce Type: cross \nAbstract: An AI coding agent works in steps: each step sends the model the agent's whole history so far and asks for the next action. That history is long and mostly unchanged from one step to the next, so serving systems keep it in a cache instead of reading it again. Published estimates of agents' energy use assume that reusing cached history costs 10% of reading it fresh, a ratio taken from API prices. The direct energy measurements that we found stop at histories of 8k tokens, while a typical agent step carries about 126k, so to our knowledge the assumption has not been tested at the lengths agents use.\n We measured the energy of cached history on 2x NVIDIA H100 GPUs serving the Qwen3-30B-A3B model with vLLM, using calls shaped like real agent steps and cached histories of 16k to 240k tokens. In our setup, reading the cached history cost only 0-3% of reading it fresh. Writing the reply cost more as the history grew, however, because each new token is computed against the whole history. Counting both, each 1,000 tokens of cached history added a nearly constant 6 J to every call. As a share of a fresh read, this cost fell as the history grew, and it matched the 10% assumption only near 128k tokens, close to the history of a typical agent step. Sharing the GPUs among several sessions and storing the cache in 8-bit floating point (FP8) each lowered the cost. We conclude that footprint models should charge cached history per token, mostly to output, rather than as a fixed share of input.",
+        "summary_vi": "arXiv:2612.20495v1 Announce Type: cross \nAbstract: An AI coding agent works in steps: each step sends the model the agent's whole history so far and asks for the next action. That history is long and ",
+        "title": "What It Costs to Remember: The Energy of Cached Context in LLM Agents"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.20507v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.20507v1",
+        "link": "https://arxiv.org/abs/2612.20507",
+        "relevance": 3,
+        "source": "arXiv cs.OS (Operating Systems)",
+        "summary": "arXiv:2612.20507v1 Announce Type: new \nAbstract: Looped language models (LoopLMs) iterate a weight-shared Transformer block across multiple loop steps per token, and adaptive-depth decoding varies that depth per request or per token. Existing LLM serving systems schedule only at inter-token boundaries and treat each token as a black box. Preserving exact per-step semantics across diverse LoopLMs, depth modes, and step-indexed 2D KV policies forces prior systems into model-specific patches, while naive exact step batching still loses 36-76% of GPU time to coupled control, execution, and memory bubbles. We present LoopServe, a serving system that inserts a dedicated intra-token Step Layer below an unchanged Token Layer. Models bind their policies through a declarative loop specification, separating model diversity from one single-writer, host-owned Step State. Over this unified state, LoopServe coordinates a dedicated host Control Core, bucketed wave dispatch, and zero-copy 2D KV translation. Across four LoopLMs, LoopServe raises active-kernel GPU time to 77-90% and achieves 1.69x geomean capacity over unmodified fixed-depth vLLM under per-request depth, plus 1.38-1.80x under iso-accuracy early exit on dense models. Under identical adaptive criteria, it supports 2.0x geomean higher request rates than loop-sglang and 2.7x over patched vLLM at matched latency. The same system binds exact adaptive self-speculation in 15 LoopSpec lines, achieving 1.55x geomean capacity over fixed-depth vLLM and up to 23.8% higher saturation throughput than static self-speculation.",
+        "summary_vi": "arXiv:2612.20507v1 Announce Type: new \nAbstract: Looped language models (LoopLMs) iterate a weight-shared Transformer block across multiple loop steps per token, and adaptive-depth decoding varies tha",
+        "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.20556v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.20556v1",
+        "link": "https://arxiv.org/abs/2612.20556",
+        "relevance": 4,
+        "source": "arXiv cs.OS (Operating Systems)",
+        "summary": "arXiv:2612.20556v1 Announce Type: new \nAbstract: Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as concurrent programming: events can mutate shared control state while a handler waits on I/O. Existing harnesses such as Pi and DeepSeek Harness have repeatedly fixed bugs that violate async safety.\n We observe that while harness ecosystems (e.g., UIs and plugins) are massive and evolve rapidly, the stateful core governing async safety is compact and stable, motivating a microkernel-like split between unverified harness services and a formally verified harness kernel. We present vHarness, which isolates the control logic governing async safety in a small, verified per-session kernel while host services perform I/O asynchronously. To prove async safety in Verus, we use a three-layer verification architecture that establishes interrupt-safe causal refinement for each run-to-completion kernel call, uses induction over call sequences to prove safety across asynchronous interruptions, and composes the kernel with a model of the asynchronous host. Under these rules, the composition proof extends kernel guarantees to external effects such as tool launches. We apply vHarness to Pi and DeepSeek Harness to build veriPi and veriDSH. Across both integrations, all 17,719 upstream tests pass and all 63 evaluated failure scenarios are blocked. vHarness prevents 440 of 846 (52.0%) historical bugs in Pi and DSH, and adds only ~1 ms of turn latency ( < 0.5% end-to-end overhead).",
+        "summary_vi": "arXiv:2612.20556v1 Announce Type: new \nAbstract: Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent re",
+        "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.20654v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.20654v1",
+        "link": "https://arxiv.org/abs/2612.20654",
+        "relevance": 4,
+        "source": "arXiv cs.PF (Performance)",
+        "summary": "arXiv:2612.20654v1 Announce Type: cross \nAbstract: Secure Neural Network Inference (SNNI) allows a Client and a Server to run a neural network on the Client's private input without revealing the Client's private input to the Server or the model weights to the Client. Function Secret Sharing (FSS)-based SNNI frameworks use single-use cryptographic assets that a trusted Dealer generates during an offline preprocessing phase. Each request consumes one cryptographic asset during the online inference phase. In distributed SNNI, the Dealer and the Server run on separate nodes. Each request therefore requires cross-node staging. The Dealer generates a cryptographic asset and delivers the corresponding cryptographic keys to the Server and the Client. Generating cryptographic assets ahead of demand reduces staging delays but requires sufficient storage capacity. Existing schedulers, such as SwiftSNNI, assume that the Dealer and the Server are co-located on a single machine. They do not account for cross-node delivery time and storage constraints.\n We present ProSwiftSNNI, the first memory-aware scheduler for concurrent SNNI in distributed settings that treats cross-node staging of cryptographic assets as a serving-scheduling problem. It runs the underlying SNNI protocol without modification. ProSwiftSNNI serves requests using a reserve of pre-generated cryptographic assets to avoid on-demand generation on reserve-hits. It also coordinates cryptographic asset generation, its cross-node delivery, and online inference phase under storage and memory constraints.\n We evaluate ProSwiftSNNI on a multi-node testbed across LAN, WiFi, 5G, and WAN. Compared with the MS-SHARK baseline, ProSwiftSNNI reduces average turnaround time by up to $10.5\\times$ and increases throughput by up to $2.6\\times$. It achieves a reserve-hit rate of 45-67% and reduces peak memory usage by up to 28.5%.",
+        "summary_vi": "arXiv:2612.20654v1 Announce Type: cross \nAbstract: Secure Neural Network Inference (SNNI) allows a Client and a Server to run a neural network on the Client's private input without revealing the Clien",
+        "title": "ProSwiftSNNI: Memory-Aware Scheduling for Distributed Secure Neural Network Inference under Network Constraints"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.20837v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.20837v1",
+        "link": "https://arxiv.org/abs/2612.20837",
+        "relevance": 3,
+        "source": "arXiv cs.PF (Performance)",
+        "summary": "arXiv:2612.20837v1 Announce Type: cross \nAbstract: Training and serving machine learning models consumes a great deal of energy, yet developers rarely know how much of it their own job uses or where it goes. Most measurement tools report a single number for the whole machine, which mixes the workload with everything else running on the host and says nothing about which phase of training or inference was responsible. We present EcoCodes, an open-source tool that measures the energy of one program and its child processes and ties each measurement to the phase the program is in. EcoCodes reads the hardware energy counters available on Linux, macOS, Windows, and NVIDIA GPUs, and gives the monitored processes their share of CPU, memory, and GPU energy. A lightweight Python SDK, with ready-made callbacks for seven frameworks including HuggingFace Transformers, PyTorch Lightning, and vLLM, labels the measurements with phases such as the forward pass, the optimizer step, prefill, or decode. Results can be written to local files, scraped by Prometheus, or followed live on a web dashboard that also reports carbon emissions and cost.",
+        "summary_vi": "arXiv:2612.20837v1 Announce Type: cross \nAbstract: Training and serving machine learning models consumes a great deal of energy, yet developers rarely know how much of it their own job uses or where i",
+        "title": "EcoCodes: Phase-Aware, Per-Process Energy and Carbon Measurement for Machine Learning Workloads"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
+    },
+    "oai:arXiv.org:2612.20917v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.20917v1",
+        "link": "https://arxiv.org/abs/2612.20917",
+        "relevance": 4,
+        "source": "arXiv cs.PL (Programming Languages)",
+        "summary": "arXiv:2612.20917v1 Announce Type: new \nAbstract: Rust shows that it is possible to build blisteringly quick systems software almost without sacrificing memory safety. Almost, because real-world Rust builds upon foundational crates that use unsafe raw-pointer operations which fall outside the purview of the Rust compiler. Endogenous verification, which starts with contracts that characterize the safe usage of low-level primitives and checks that the code built on top of them satisfies the contracts, is a classical remedy, but has historically been hard to scale, as it required human experts to painstakingly annotate the code with detailed contracts and invariants. We present Centrifuge, which uses AI agents that flip this cost-benefit analysis. First, we develop refinement type contracts for Rust's core and alloc libraries that track the spatial provenance of raw pointers, capturing subtleties such as out-of-bounds pointer arithmetic, zero-sized accesses and overflow. Second, we show how Centrifuge delegates the labor of annotation to an agent that formalizes the invariants of a crate's types and traits, and then lifts contracts up the call graph until Flux verifies the code. Third, we describe the challenges that arise in practice, such as bit-packing, modular arithmetic and concurrency, and the new verification constructs we introduced to circumvent them. Finally, we evaluate Centrifuge on 17 low-level crates, where it verifies 91.6% of 4,891 functions and pinpoints twelve bugs, showing that agentic endogenous verification is a practical way to prevent classes of memory safety errors at compile time.",
+        "summary_vi": "arXiv:2612.20917v1 Announce Type: new \nAbstract: Rust shows that it is possible to build blisteringly quick systems software almost without sacrificing memory safety. Almost, because real-world Rust b",
+        "title": "Raw Pointers, Refined: Agentic Verification of Unsafe Rust"
+      },
+      "first_seen": "2026-12-15T15:47:07.820214+00:00"
     }
   },
   "rejected": {
@@ -1425,6 +1810,7 @@
     "https://lwn.net/Articles/1113190/": "2026-12-11T22:27:08.149940+00:00",
     "https://lwn.net/Articles/1113256/": "2026-12-14T09:41:57.366771+00:00",
     "https://lwn.net/Articles/1113837/": "2026-12-14T23:29:49.435309+00:00",
+    "https://lwn.net/Articles/1114183/": "2026-12-15T15:47:07.820214+00:00",
     "https://rcrwireless.com/?p=436022": "2026-11-16T14:02:56.215796+00:00",
     "https://rcrwireless.com/?p=436031": "2026-11-17T04:12:42.219852+00:00",
     "https://rcrwireless.com/?p=436036": "2026-11-17T14:58:30.205439+00:00",
@@ -1456,6 +1842,7 @@
     "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html": "2026-12-11T22:27:08.149940+00:00",
     "https://rocm.blogs.amd.com/software-tools-optimization/rccl-sdma-pytorch/README.html": "2026-12-10T21:24:17.218742+00:00",
     "https://rocm.blogs.amd.com/software-tools-optimization/spec-decode-ultraquant/README.html": "2026-12-10T21:24:17.218742+00:00",
+    "https://spectrum.ieee.org/bot-detection-social-media": "2026-12-15T15:47:07.820214+00:00",
     "https://spectrum.ieee.org/fighting-back-against-deep-fakes": "2026-11-20T14:27:51.458269+00:00",
     "https://spectrum.ieee.org/huawei-trial-implications-for-6g": "2026-12-03T05:37:28.701688+00:00",
     "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html": "2026-11-19T02:51:55.687950+00:00",
@@ -1468,7 +1855,6 @@
     "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html": "2026-11-16T14:02:56.215796+00:00",
     "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html": "2026-11-17T14:58:30.205439+00:00",
     "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html": "2026-11-21T13:44:30.058649+00:00",
-    "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html": "2026-11-15T01:19:48.657238+00:00",
     "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html": "2026-11-21T02:51:34.761374+00:00",
     "https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html": "2026-11-16T14:02:56.215796+00:00",
     "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html": "2026-11-20T14:27:51.458269+00:00",
@@ -1498,7 +1884,6 @@
     "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html": "2026-11-27T15:39:11.917902+00:00",
     "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html": "2026-11-17T14:58:30.205439+00:00",
     "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html": "2026-11-25T04:37:34.722916+00:00",
-    "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html": "2026-11-15T12:58:38.751183+00:00",
     "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html": "2026-11-18T14:37:51.704910+00:00",
     "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html": "2026-11-24T16:28:10.327988+00:00",
     "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html": "2026-11-27T15:39:11.917902+00:00",
@@ -1538,6 +1923,7 @@
     "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html": "2026-11-21T02:51:34.761374+00:00",
     "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html": "2026-11-25T04:37:34.722916+00:00",
     "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html": "2026-11-26T03:47:54.822371+00:00",
+    "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html": "2026-12-15T15:47:07.820214+00:00",
     "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html": "2026-12-02T00:27:35.064072+00:00",
     "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html": "2026-12-09T06:09:26.168823+00:00",
     "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html": "2026-12-08T07:17:47.022938+00:00",
@@ -1545,6 +1931,7 @@
     "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html": "2026-12-09T06:09:26.168823+00:00",
     "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html": "2026-12-10T09:58:09.003092+00:00",
     "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": "2026-12-08T07:17:47.022938+00:00",
+    "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html": "2026-12-15T15:47:07.820214+00:00",
     "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": "2026-12-05T03:06:21.406582+00:00",
     "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": "2026-12-14T09:41:57.366771+00:00",
     "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": "2026-12-10T09:58:09.003092+00:00",
@@ -1600,6 +1987,8 @@
     "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html": "2026-12-14T23:29:49.435309+00:00",
     "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html": "2026-12-14T23:29:49.435309+00:00",
     "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html": "2026-12-09T19:30:00.660387+00:00",
+    "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html": "2026-12-15T15:47:07.820214+00:00",
+    "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html": "2026-12-15T15:47:07.820214+00:00",
     "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": "2026-12-07T17:34:14.081172+00:00",
     "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html": "2026-12-07T17:34:14.081172+00:00",
     "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": "2026-12-05T14:45:47.298542+00:00",
@@ -1699,6 +2088,7 @@
     "https://www.phoronix.com/news/DXVK-3.2.1": "2026-12-08T17:15:49.628803+00:00",
     "https://www.phoronix.com/news/Debian-13.8-Released": "2026-11-21T13:44:30.058649+00:00",
     "https://www.phoronix.com/news/Debian-14-Artwork-Voting": "2026-12-13T20:23:11.217709+00:00",
+    "https://www.phoronix.com/news/Debian-14-Freeze-Dates": "2026-12-15T15:47:07.820214+00:00",
     "https://www.phoronix.com/news/Debian-APT-Removing-Features": "2026-11-19T14:54:20.761013+00:00",
     "https://www.phoronix.com/news/Debian-Expands-Inference-Portal": "2026-12-02T00:27:35.064072+00:00",
     "https://www.phoronix.com/news/Earthqaic-Gallium3D-Mesa-27.0": "2026-11-28T03:34:25.991968+00:00",
@@ -1815,6 +2205,7 @@
     "https://www.phoronix.com/news/Tenstorrent-Atlantis-Linux-DT": "2026-11-30T17:33:03.284750+00:00",
     "https://www.phoronix.com/news/TornadoVM-8.2": "2026-11-24T16:28:10.327988+00:00",
     "https://www.phoronix.com/news/Torvalds-File-Length-Limit": "2026-12-11T22:27:08.149940+00:00",
+    "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview": "2026-12-12T11:31:04.308309+00:00",
     "https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-1": "2026-11-27T03:51:03.263031+00:00",
     "https://www.phoronix.com/news/Ubuntu-AI-Desktop-Interact": "2026-11-24T16:28:10.327988+00:00",
     "https://www.phoronix.com/news/Unsloth-Desktop-Ryzen-AI-NPU": "2026-11-19T14:54:20.761013+00:00",
@@ -1823,6 +2214,7 @@
     "https://www.phoronix.com/news/Vulkan-AMDX-Ray-Tracing-Struct": "2026-11-20T14:27:51.458269+00:00",
     "https://www.phoronix.com/news/Vulkan-Macs-Go-KosmicKrisp": "2026-11-26T03:47:54.822371+00:00",
     "https://www.phoronix.com/news/Weston-17.0-Alpha": "2026-12-02T17:01:49.706687+00:00",
+    "https://www.phoronix.com/news/Windows-WSL-3.1-Released": "2026-12-12T11:31:04.308309+00:00",
     "https://www.phoronix.com/news/Wine-11.23-Released": "2026-11-28T03:34:25.991968+00:00",
     "https://www.phoronix.com/news/Wine-12.0-rc1-Released": "2026-12-05T03:06:21.406582+00:00",
     "https://www.phoronix.com/news/Wine-12.0-rc2": "2026-12-12T11:31:04.308309+00:00",
@@ -1852,13 +2244,7 @@
     "https://www.phoronix.com/review/system76-thelio-prime": "2026-11-21T02:51:34.761374+00:00",
     "https://www.phoronix.com/review/ubuntu-2610-dell-xps-14": "2026-11-24T16:28:10.327988+00:00",
     "https://www.phoronix.com/review/windows-linux-zbook-g1a-2026": "2026-12-08T17:15:49.628803+00:00",
-    "https://www.reddit.com/r/embedded/t3_1xw5xya": "2026-11-15T01:19:48.657238+00:00",
     "https://www.reddit.com/r/embedded/t3_1xwfcq9": "2026-11-16T01:23:59.141401+00:00",
-    "https://www.reddit.com/r/embedded/t3_1xwfk22": "2026-11-15T01:19:48.657238+00:00",
-    "https://www.reddit.com/r/embedded/t3_1xwhya0": "2026-11-15T01:19:48.657238+00:00",
-    "https://www.reddit.com/r/embedded/t3_1xwiqn4": "2026-11-15T01:19:48.657238+00:00",
-    "https://www.reddit.com/r/embedded/t3_1xwp7e8": "2026-11-15T12:58:38.751183+00:00",
-    "https://www.reddit.com/r/embedded/t3_1xwsh9y": "2026-11-15T12:58:38.751183+00:00",
     "https://www.reddit.com/r/embedded/t3_1xwxsly": "2026-11-16T01:23:59.141401+00:00",
     "https://www.reddit.com/r/embedded/t3_1xxp07o": "2026-11-16T14:02:56.215796+00:00",
     "https://www.reddit.com/r/embedded/t3_1xxqxn4": "2026-11-17T04:12:42.219852+00:00",
@@ -1892,6 +2278,7 @@
     "https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws": "2026-12-01T10:14:39.273724+00:00",
     "https://www.redhat.com/en/blog/more-choice-virtual-desktops-omnissa-horizon-red-hat-openshift-virtualization": "2026-12-09T19:30:00.660387+00:00",
     "https://www.redhat.com/en/blog/moving-data-edge-what-send-how-send-it-and-what-be-careful-about": "2026-12-08T17:15:49.628803+00:00",
+    "https://www.redhat.com/en/blog/neocloud-playbook-turning-gpu-capacity-software-revenue": "2026-12-15T15:47:07.820214+00:00",
     "https://www.redhat.com/en/blog/optimizing-enterprise-ai-inference-tensormesh-platform-achieves-red-hat-openshift-certification": "2026-12-02T00:27:35.064072+00:00",
     "https://www.redhat.com/en/blog/red-hat-ai-36-introduces-ai-service-provider-enhancements-multicluster-model-services": "2026-12-08T17:15:49.628803+00:00",
     "https://www.redhat.com/en/blog/red-hat-delivers-day-0-support-nvidia-vera-rubin-platform": "2026-11-30T17:33:03.284750+00:00",
@@ -2798,6 +3185,10 @@
     "oai:arXiv.org:2612.17415v1": "2026-12-14T09:41:57.366771+00:00",
     "oai:arXiv.org:2612.17429v1": "2026-12-14T09:41:57.366771+00:00",
     "oai:arXiv.org:2612.17875v1": "2026-12-14T23:29:49.435309+00:00",
+    "oai:arXiv.org:2612.19040v1": "2026-12-15T15:47:07.820214+00:00",
+    "oai:arXiv.org:2612.19065v1": "2026-12-15T15:47:07.820214+00:00",
+    "oai:arXiv.org:2612.19431v1": "2026-12-15T15:47:07.820214+00:00",
+    "oai:arXiv.org:2612.19618v1": "2026-12-15T15:47:07.820214+00:00",
     "tag:blog.quarkslab.com,2026-12-01:/how-to-fit-a-truck-in-a-box.html": "2026-12-02T00:27:35.064072+00:00",
     "tag:github.com,2008:Repository/34010061/SED-Agilex5-ALL-Q26.3-Rel-1.1": "2026-11-26T15:49:08.686470+00:00"
   }
