@@ -44,7 +44,6 @@
     "https://lwn.net/Articles/1092659/": "2026-12-07T02:53:25.162838+00:00",
     "https://lwn.net/Articles/1092660/": "2026-12-07T02:53:25.162838+00:00",
     "https://lwn.net/Articles/1106537/": "2026-11-20T02:39:50.793304+00:00",
-    "https://lwn.net/Articles/1107606/": "2026-11-16T14:02:56.215796+00:00",
     "https://lwn.net/Articles/1107815/": "2026-12-08T07:17:47.022938+00:00",
     "https://lwn.net/Articles/1108400/": "2026-12-03T21:11:57.182524+00:00",
     "https://lwn.net/Articles/1108845/": "2026-12-08T17:15:49.628803+00:00",
@@ -91,6 +90,7 @@
     "https://rcrwireless.com/?p=436203": "2026-11-25T16:06:44.747920+00:00",
     "https://rcrwireless.com/?p=436207": "2026-11-26T03:47:54.822371+00:00",
     "https://rcrwireless.com/?p=436209": "2026-11-26T15:49:08.686470+00:00",
+    "https://rocm.blogs.amd.com/software-tools-optimization/flydsl_mega_moe_ep/README.html": "2026-12-16T16:20:39.787521+00:00",
     "https://spectrum.ieee.org/direct-to-device-satellite-airship": "2026-12-10T21:24:17.218742+00:00",
     "https://spectrum.ieee.org/thermal-noise-communication-impedance": "2026-11-23T01:58:59.446338+00:00",
     "https://spectrum.ieee.org/wireless-network-5g-for-trains": "2026-11-20T02:39:50.793304+00:00",
@@ -111,7 +111,6 @@
     "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html": "2026-11-20T02:39:50.793304+00:00",
     "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html": "2026-11-22T13:48:45.757130+00:00",
     "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html": "2026-11-17T04:12:42.219852+00:00",
-    "https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html": "2026-11-16T14:02:56.215796+00:00",
     "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html": "2026-11-27T03:51:03.263031+00:00",
     "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html": "2026-11-23T16:30:34.139091+00:00",
     "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": "2026-12-09T19:30:00.660387+00:00",
@@ -140,6 +139,7 @@
     "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html": "2026-12-13T09:18:00.475759+00:00",
     "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html": "2026-12-13T20:23:11.217709+00:00",
     "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html": "2026-12-10T21:24:17.218742+00:00",
+    "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": "2026-12-16T16:20:39.787521+00:00",
     "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": "2026-12-01T10:14:39.273724+00:00",
     "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": "2026-12-07T17:34:14.081172+00:00",
     "https://www.cnx-software.com/?p=175484": "2026-12-07T02:53:25.162838+00:00",
@@ -232,7 +232,6 @@
     "https://www.phoronix.com/news/KDE-Plasma-6.8-Autoscroll": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/LLVM-Begins-Landing-Intel-PISA": "2026-12-08T07:17:47.022938+00:00",
     "https://www.phoronix.com/news/LLVM-Debates-AGENTS-MD": "2026-12-07T02:53:25.162838+00:00",
-    "https://www.phoronix.com/news/LLVM-R600-Backend-To-Retire": "2026-11-16T14:02:56.215796+00:00",
     "https://www.phoronix.com/news/Lemonade-11.9-ROCm-HRX": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver": "2026-12-05T03:06:21.406582+00:00",
     "https://www.phoronix.com/news/Librem-5-v2-Announced": "2026-11-17T04:12:42.219852+00:00",
@@ -289,14 +288,15 @@
     "https://www.phoronix.com/news/Wine-11.17-Released": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/XDC-2026-Talks": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/news/Zenwalk-2026-Current": "2026-12-07T02:53:25.162838+00:00",
+    "https://www.phoronix.com/news/chipStar-1.4": "2026-12-16T16:20:39.787521+00:00",
     "https://www.phoronix.com/news/systemd-263-rc1": "2026-11-27T15:39:11.917902+00:00",
     "https://www.phoronix.com/news/x86-simd-sort-8.0": "2026-12-04T10:50:23.322877+00:00",
     "https://www.phoronix.com/news/xf86-input-2026-updates": "2026-12-14T09:41:57.366771+00:00",
     "https://www.phoronix.com/news/zlib-rs-0.6.9": "2026-11-25T04:37:34.722916+00:00",
     "https://www.phoronix.com/review/amazon-linux-2027-benchmarks": "2026-12-07T02:53:25.162838+00:00",
     "https://www.phoronix.com/review/amd-aocc-6-halo": "2026-12-07T17:34:14.081172+00:00",
+    "https://www.phoronix.com/review/linux-510-linux-74": "2026-12-16T16:20:39.787521+00:00",
     "https://www.phoronix.com/review/windows-ubuntu2610-strix-halo": "2026-11-20T02:39:50.793304+00:00",
-    "https://www.reddit.com/r/embedded/t3_1xxh0gt": "2026-11-16T14:02:56.215796+00:00",
     "https://www.reddit.com/r/embedded/t3_1xxjd03": "2026-11-17T04:12:42.219852+00:00",
     "https://www.reddit.com/r/embedded/t3_1xxloob": "2026-11-17T04:12:42.219852+00:00",
     "https://www.reddit.com/r/embedded/t3_1xxox2u": "2026-11-17T14:58:30.205439+00:00",
@@ -326,6 +326,7 @@
     "oai:arXiv.org:2502.06293v2": "2026-11-19T14:54:20.761013+00:00",
     "oai:arXiv.org:2511.23406v2": "2026-12-07T02:53:25.162838+00:00",
     "oai:arXiv.org:2512.18436v3": "2026-11-18T14:37:51.704910+00:00",
+    "oai:arXiv.org:2602.04847v4": "2026-12-16T16:20:39.787521+00:00",
     "oai:arXiv.org:2602.20826v2": "2026-12-11T22:27:08.149940+00:00",
     "oai:arXiv.org:2603.18604v2": "2026-11-21T02:51:34.761374+00:00",
     "oai:arXiv.org:2603.21466v3": "2026-11-18T14:37:51.704910+00:00",
@@ -391,7 +392,6 @@
     "oai:arXiv.org:2611.17456v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.17654v1": "2026-11-17T14:58:30.205439+00:00",
     "oai:arXiv.org:2611.17659v1": "2026-11-17T14:58:30.205439+00:00",
-    "oai:arXiv.org:2611.17723v1": "2026-11-16T14:02:56.215796+00:00",
     "oai:arXiv.org:2611.19282v1": "2026-11-18T03:11:30.700802+00:00",
     "oai:arXiv.org:2611.19309v1": "2026-11-18T03:11:30.700802+00:00",
     "oai:arXiv.org:2611.19430v1": "2026-11-18T03:11:30.700802+00:00",
@@ -554,6 +554,32 @@
     "tag:github.com,2008:Repository/459729112/v2.2.1": "2026-12-02T17:01:49.706687+00:00"
   },
   "pending": {
+    "https://developer.nvidia.com/blog/?p=126466": {
+      "entry": {
+        "category": "embedded",
+        "id": "https://developer.nvidia.com/blog/?p=126466",
+        "link": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+        "relevance": 3,
+        "source": "NVIDIA Technical Blog (Jetson)",
+        "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+        "summary_vi": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+        "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "https://lwn.net/Articles/1112333/": {
+      "entry": {
+        "category": "embedded",
+        "id": "https://lwn.net/Articles/1112333/",
+        "link": "https://lwn.net/Articles/1112333/",
+        "relevance": 3,
+        "source": "LWN.net Front Page",
+        "summary": "Argument defaults for Python functions are calculated when the function is\ndefined, which can lead to some unexpected behavior at times. Five years\nago, Chris Angelico proposed a way to\ngenerate those default values at run time, when the function is called, in\n PEP 671 (\"Syntax for\nlate-bound function argument defaults\"). There was a lot of discussion at\nthe time, along with efforts to turn it\ninto a more general deferred-computation \nscheme, which seemed to derail the PEP. Now, Angelico is back\nwith an updated PEP that he posted\nfor discussion at the end of November.",
+        "summary_vi": "Argument defaults for Python functions are calculated when the function is\ndefined, which can lead to some unexpected behavior at times. Five years\nago, Chris Angelico proposed a way to\ngenerate those",
+        "title": "[$] Late-bound argument defaults for Python"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
     "https://lwn.net/Articles/1113836/": {
       "entry": {
         "category": "embedded",
@@ -580,6 +606,32 @@
       },
       "first_seen": "2026-12-15T15:47:07.820214+00:00"
     },
+    "https://lwn.net/Articles/1114412/": {
+      "entry": {
+        "category": "embedded",
+        "id": "https://lwn.net/Articles/1114412/",
+        "link": "https://lwn.net/Articles/1114412/",
+        "relevance": 3,
+        "source": "LWN.net Front Page",
+        "summary": "Security updates have been issued by AlmaLinux (emacs, expat, fontforge, gstreamer1-plugins-good, kernel, mod_md, rsyslog, and webkit2gtk3), Debian (bluez, linux-6.12, shadow, and wpa), Fedora (awatcher, cups, dnf5, gnome-remote-desktop, headscale, hugo, kernel, perl-JSON-PP, pypy, python-bottle, python-curtsies, python-httpx2, sgx-pccs, and sudo-rs), Oracle (bluez, dbus, expat, git-lfs, gnupg2, grafana, gstreamer1-plugins-good, kernel, podman, python-dns, rpm, thunderbird, and unbound), Red Hat (git-lfs, go-fdo-client, go-fdo-server, host-metering, ignition, nodejs:22, nodejs:24, nodejs:26, osbuild-composer, and sqlite), Slackware (shadow), SUSE (apache2, apache2-mod_auth_mellon, AppStream, binutils, c-ares, ccache, clamav, cockpit, containerd, cups, curl, efivar, expat, ffmpeg-7, fltk, frr, gcc16, gdm, git, glib-networking, glibc, go1.26, go1.27, google-guest-agent, google-extension-manager, protoc-gen- go-grpc, protoc-gen-go, gpgme, grub2, gssproxy, helm, hivex, ImageMagick, krb5, libblockdev, libgpg-error, libical, libjxl, libraw, librelp, libsemanage, libslirp, libsolv, libzypp, zypper, libsoup, libtirpc, libXfont2, libxml2, libyang, net-snmp, nfs-utils, nginx, nodejs22, ongres-scram, ongres-stringprep, postgresql-jdbc, openCryptoki, openssl-3, patch, perl-Convert-ASN1, policycoreutils, poppler, postgresql-jdbc, python-configobj, python-dnspython, python-oauthlib, python-pyasn1, python-pymongo, python-ruff, python-scp, python-setuptools, raptor, rpm, samba, sccache, shadow, skopeo, sqlite3, sssd, sudo, thunderbird, tomcat10, tomcat11, tree-sitter, vexctl, and zstd), and Ubuntu (axis, bzip2, dpkg, gdcm, hplip, libbpf, lua5.1, openrefine, pango1.0, patch, perl, python-certbot, sudo, unrar-nonfree, uriparser, varnish, wget, and xdg-dbus-proxy).",
+        "summary_vi": "Security updates have been issued by AlmaLinux (emacs, expat, fontforge, gstreamer1-plugins-good, kernel, mod_md, rsyslog, and webkit2gtk3), Debian (bluez, linux-6.12, shadow, and wpa), Fedora (awatch",
+        "title": "Security updates for Wednesday"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "https://lwn.net/Articles/1114418/": {
+      "entry": {
+        "category": "embedded",
+        "id": "https://lwn.net/Articles/1114418/",
+        "link": "https://lwn.net/Articles/1114418/",
+        "relevance": 3,
+        "source": "LWN.net Front Page",
+        "summary": "The Sigma Star blog is carrying an article by\nRichard Weinberger about the Xenomai realtime system.\n \n \n Xenomai doesn't try to make Linux a realtime kernel. It tames Linux\n instead. From an application's point of view, it still feels like\n programming for Linux.\n \n Xenomai places its own realtime kernel, called Cobalt, inside the\n Linux kernel and lets it run side by side with Linux.\n \n Both kernels share the same hardware, so somebody has to decide who\n gets to handle an interrupt first. That's the job of the interrupt\n pipeline. It's what makes realtime happen on a Xenomai system.",
+        "summary_vi": "The Sigma Star blog is carrying an article by\nRichard Weinberger about the Xenomai realtime system.\n \n \n Xenomai doesn't try to make Linux a realtime kernel. It tames Linux\n instead. From an applicati",
+        "title": "A Gentle Introduction to Xenomai (Sigma Star)"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
     "https://rocm.blogs.amd.com/artificial-intelligence/strix-halo-agentic/README.html": {
       "entry": {
         "category": "embedded",
@@ -590,19 +642,6 @@
         "summary": "Large language models can do more than answer questions. In an agentic coding workflow, you describe a task, and an agent harness lets the model inspect files, make edits, run commands, and decide what to do next based on the results.",
         "summary_vi": "Autonomous agentic coding workflows allow AI models to autonomously read files, edit code, and execute shell commands to complete programming tasks. This article explores running these interactive local AI agent workflows directly on AMD Strix Halo hardware.",
         "title": "Agentic Coding in Your Lap: Running AI Locally on Strix Halo"
-      },
-      "first_seen": "2026-12-16T01:35:44.913053+00:00"
-    },
-    "https://rocm.blogs.amd.com/software-tools-optimization/flydsl_mega_moe_ep/README.html": {
-      "entry": {
-        "category": "embedded",
-        "id": "https://rocm.blogs.amd.com/software-tools-optimization/flydsl_mega_moe_ep/README.html",
-        "link": "https://rocm.blogs.amd.com/software-tools-optimization/flydsl_mega_moe_ep/README.html",
-        "relevance": 4,
-        "source": "AMD ROCm Blog",
-        "summary": "Mixture-of-Experts (MoE) layers account for a large share of the cost of serving today’s large language\nmodels. With expert\nparallelism (EP), each GPU holds a slice of the experts, so every MoE layer has to move token rows to the GPUs\nthat own their experts, run two GEMMs there, and move the results back. In a conventional implementation these\nare separate steps: the GPUs wait for the transfers, then compute, then wait again.",
-        "summary_vi": "Serving Mixture-of-Experts (MoE) models across multiple GPUs causes latency because GPUs wait for inter-node data transfers before executing matrix computations (GEMMs). The FlyDSL MegaMoE EP kernel on AMD Instinct MI355X eliminates this pipeline stall by fusing data communication and compute operations into a single kernel.",
-        "title": "FlyDSL MegaMoE EP Kernel on AMD Instinct MI355X: Fusing Communication and Compute in One FlyDSL Kernel"
       },
       "first_seen": "2026-12-16T01:35:44.913053+00:00"
     },
@@ -618,6 +657,45 @@
         "title": "Hyperloom on AMD Radeon GPUs and Ryzen AI Max"
       },
       "first_seen": "2026-12-16T01:35:44.913053+00:00"
+    },
+    "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html": {
+      "entry": {
+        "category": "security",
+        "id": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+        "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+        "relevance": 3,
+        "source": "The Hacker News",
+        "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.\n\n\"This release addresses the security issue CVE-2026-151084, a vulnerability",
+        "summary_vi": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl ",
+        "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html": {
+      "entry": {
+        "category": "security",
+        "id": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "relevance": 3,
+        "source": "The Hacker News",
+        "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.\n\n\"SAP NetWeaver AS ABAP and ABAP",
+        "summary_vi": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2",
+        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "https://thehackernews.com/2026/12/rebuild-planet.html": {
+      "entry": {
+        "category": "security",
+        "id": "https://thehackernews.com/2026/12/rebuild-planet.html",
+        "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+        "relevance": 3,
+        "source": "The Hacker News",
+        "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEvery single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
+        "summary_vi": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEv",
+        "title": "Rebuild the planet"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
     },
     "https://www.cnx-software.com/?p=181463": {
       "entry": {
@@ -671,6 +749,19 @@
       },
       "first_seen": "2026-12-16T09:39:30.930043+00:00"
     },
+    "https://www.cnx-software.com/?p=181573": {
+      "entry": {
+        "category": "embedded",
+        "id": "https://www.cnx-software.com/?p=181573",
+        "link": "https://www.cnx-software.com/2026/12/16/tweed-by-thread-group-sub-ghz-wireless-standard-targets-commercial-and-industrial-environments/",
+        "relevance": 3,
+        "source": "CNX Software",
+        "summary": "Tweed by Thread Group is an upcoming open sub-GHz wireless standard that brings secure, low-power, low-latency, IP-based mesh networking to commercial and industrial applications with greater range and wall penetration capability than 2.4 GHz Thread. It reuses Thread’s IPv6 mesh stack, but relies on a sub-GHz 802.15.4 radio layer, instead of operating at 2.4 GHz. The maximum bitrate is 100 kbps compared to the 250 kbps offered by Thread for Smart Home applications. Tweed highlights: PHY – 100 kbps IEEE 802.15.4 O-QPSK with 1:8 spreading Regulatory Compliance – One PHY for Europe (ETSI) and the U.S. (FCC) ETSI – +14 dBm max Tx power, up to 10% duty cycle for Border Routers and up to 2.8% duty cycle for nodes, with 4 channels at 868 MHz and 3 channels at 915 MHz FCC – +30 dBm max Tx power, 100% duty cycle for all devices, 21 channels at 915 MHz Stack [...] \n The post Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments appeared first on CNX Software - Embedded Systems News .",
+        "summary_vi": "Tweed by Thread Group is an upcoming open sub-GHz wireless standard that brings secure, low-power, low-latency, IP-based mesh networking to commercial and industrial applications with greater range an",
+        "title": "Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
     "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16": {
       "entry": {
         "category": "embedded",
@@ -710,6 +801,32 @@
       },
       "first_seen": "2026-12-14T23:29:49.435309+00:00"
     },
+    "https://www.phoronix.com/news/Linux-7.4-Feature-Reminder": {
+      "entry": {
+        "category": "embedded",
+        "id": "https://www.phoronix.com/news/Linux-7.4-Feature-Reminder",
+        "link": "https://www.phoronix.com/news/Linux-7.4-Feature-Reminder",
+        "relevance": 3,
+        "source": "Phoronix",
+        "summary": "The Linux 7.4 kernel is expected to be released this weekend as a wonderful end-of-year holiday gift to Linux users. Here is a look at the most exciting aspects of this new kernel, which is especially beneficial for AMD Linux users...",
+        "summary_vi": "The Linux 7.4 kernel is expected to be released this weekend as a wonderful end-of-year holiday gift to Linux users. Here is a look at the most exciting aspects of this new kernel, which is especially",
+        "title": "Linux 7.4 Is A Wonderful Christmas Gift For AMD Users With HDMI 2.1, PerfOpt & More"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "https://www.phoronix.com/news/Linux-GPU-Type-Proposal": {
+      "entry": {
+        "category": "embedded",
+        "id": "https://www.phoronix.com/news/Linux-GPU-Type-Proposal",
+        "link": "https://www.phoronix.com/news/Linux-GPU-Type-Proposal",
+        "relevance": 3,
+        "source": "Phoronix",
+        "summary": "As an evolution from the earlier proposal for the AMDGPU Linux driver indicating whether a GPU is an iGPU/APU rather than discrete GPU, there is now a multi-driver patch series for introducing a \"gpu_type\" sysfs attribute for more readily indicating whether a given graphics device on Linux is integrated or discrete graphics...",
+        "summary_vi": "As an evolution from the earlier proposal for the AMDGPU Linux driver indicating whether a GPU is an iGPU/APU rather than discrete GPU, there is now a multi-driver patch series for introducing a \"gpu_",
+        "title": "Generic \"gpu_type\" Proposed For Linux DRM Drivers For Differentiating iGPU vs. dGPU"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
     "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End": {
       "entry": {
         "category": "embedded",
@@ -736,31 +853,44 @@
       },
       "first_seen": "2026-12-14T09:41:57.366771+00:00"
     },
-    "https://www.phoronix.com/news/chipStar-1.4": {
+    "https://www.phoronix.com/news/XWayland-26.1-Released": {
       "entry": {
         "category": "embedded",
-        "id": "https://www.phoronix.com/news/chipStar-1.4",
-        "link": "https://www.phoronix.com/news/chipStar-1.4",
-        "relevance": 4,
+        "id": "https://www.phoronix.com/news/XWayland-26.1-Released",
+        "link": "https://www.phoronix.com/news/XWayland-26.1-Released",
+        "relevance": 3,
         "source": "Phoronix",
-        "summary": "The open-source chipStar project, which has been focused on allowing AMD HIP and NVIDIA CUDA programs to run on SPIR-V and in turn OpenCL and Level Zero APIs, now has an experimental Vulkan back-end alternative. AMD HIP programs are now running with this experimental Vulkan code-path. From there you can even go layering crazy and get HIP programs running on macOS by chipStar atop Vulkan, interfacing with the Mesa KosmicKrisp driver, and from there interfacing with the Apple Metal drivers...",
-        "summary_vi": "The open-source chipStar project, which translates AMD HIP and NVIDIA CUDA programs to run on open cross-platform compute APIs, added an experimental Vulkan backend. This enables AMD HIP applications to execute via Vulkan, allowing multi-layered execution stacks such as running HIP programs on macOS over Metal drivers.",
-        "title": "chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs"
+        "summary": "Just in time for the holidays and sticking to the \"26.x\" versioning, XWayland 26.1 is out today as the first feature release since XWayland 24.1 debuted two years ago...",
+        "summary_vi": "Just in time for the holidays and sticking to the \"26.x\" versioning, XWayland 26.1 is out today as the first feature release since XWayland 24.1 debuted two years ago...",
+        "title": "XWayland 26.1 Released With Two Years Worth Of Improvements"
       },
-      "first_seen": "2026-12-16T01:35:44.913053+00:00"
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
     },
-    "https://www.phoronix.com/review/linux-510-linux-74": {
+    "https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing": {
       "entry": {
         "category": "embedded",
-        "id": "https://www.phoronix.com/review/linux-510-linux-74",
-        "link": "https://www.phoronix.com/review/linux-510-linux-74",
-        "relevance": 4,
+        "id": "https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing",
+        "link": "https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing",
+        "relevance": 3,
         "source": "Phoronix",
-        "summary": "Following last week's article looking at Linux 2025 vs. 2026 kernel performance, I powered up an older AMD Ryzen Threadripper server for conducting a multi-year Linux LTS kernel comparison. Today's article is looking at how the Linux kernel performance has evolved since Linux 5.10 LTS that released in December 2020. Linux 5.10, 5.15, 6.1, 6.6, 6.12, 6.18, 7.3 (likely this year's LTS), and Linux 7.4 Git were all benchmarked on the same hardware.",
-        "summary_vi": "Benchmarking Linux kernels from version 5.10 LTS to 7.4 Git on an AMD Ryzen Threadripper server demonstrates a 24% geometric mean performance improvement. Concurrently, the newer kernels reduced CPU power consumption to 83% of the baseline 2020 release.",
-        "title": "Linux 5.10 LTS To Linux 7.4 Kernel Benchmarks: 24% Geo Mean Improvement At 83% The CPU Power"
+        "summary": "For those making use of Linux's Zswap as a compressed RAM cache in front of a disk's swap, a set of patches posted to the Linux kernel mailing list introduce batch entry freeing. This batching work is showing some promising results for helping further enhance Zswap performance...",
+        "summary_vi": "For those making use of Linux's Zswap as a compressed RAM cache in front of a disk's swap, a set of patches posted to the Linux kernel mailing list introduce batch entry freeing. This batching work is",
+        "title": "Batch Entry Freeing Shows Very Nice Improvement For Linuz Zswap Performance"
       },
-      "first_seen": "2026-12-16T01:35:44.913053+00:00"
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "https://www.phoronix.com/review/bcachefs-140": {
+      "entry": {
+        "category": "embedded",
+        "id": "https://www.phoronix.com/review/bcachefs-140",
+        "link": "https://www.phoronix.com/review/bcachefs-140",
+        "relevance": 3,
+        "source": "Phoronix",
+        "summary": "This week marked the release of Bcachefs 1.40 and is significant for now being 100% converted to Rust. There are \"no C remains in the codebase.\" With the significant Bcachefs out-of-tree file-system update, I was curious to see how the new version is performing relative to the prior Bcachefs 1.39 series.",
+        "summary_vi": "This week marked the release of Bcachefs 1.40 and is significant for now being 100% converted to Rust. There are \"no C remains in the codebase.\" With the significant Bcachefs out-of-tree file-system u",
+        "title": "Bcachefs 1.40 Benchmarks Show Faster Random Reads But Slower Elsewhere"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
     },
     "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite": {
       "entry": {
@@ -775,6 +905,58 @@
       },
       "first_seen": "2026-12-14T23:29:49.435309+00:00"
     },
+    "https://www.redhat.com/en/blog/data-connect-hub-unified-foundation-security-focused-enterprise-connectivity": {
+      "entry": {
+        "category": "virt",
+        "id": "https://www.redhat.com/en/blog/data-connect-hub-unified-foundation-security-focused-enterprise-connectivity",
+        "link": "https://www.redhat.com/en/blog/data-connect-hub-unified-foundation-security-focused-enterprise-connectivity",
+        "relevance": 3,
+        "source": "Red Hat Blog",
+        "summary": "In Red Hat AI 3.6 we’re introducing data connect hub in Developer Preview as a shared connectivity layer for Red Hat AI. Data connect hub enables developers to connect enterprise data sources once and reuse those connections across AI applications, reducing custom integration effort and maintenance. For customers, this makes it easier to ground AI applications and agents in trusted enterprise data while maintaining control over data access.With Red Hat AI 3.6, organizations can configure data connections once and make them available across the platform. Agentic and traditional AI workloads c",
+        "summary_vi": "In Red Hat AI 3.6 we’re introducing data connect hub in Developer Preview as a shared connectivity layer for Red Hat AI. Data connect hub enables developers to connect enterprise data sources once and",
+        "title": "Data Connect Hub: A unified foundation for security-focused enterprise connectivity"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "https://www.redhat.com/en/blog/how-open-hybrid-infrastructure-powers-agentic-era": {
+      "entry": {
+        "category": "virt",
+        "id": "https://www.redhat.com/en/blog/how-open-hybrid-infrastructure-powers-agentic-era",
+        "link": "https://www.redhat.com/en/blog/how-open-hybrid-infrastructure-powers-agentic-era",
+        "relevance": 3,
+        "source": "Red Hat Blog",
+        "summary": "When it comes to scaling AI, a lot of the conversation centers on budget—how to secure the investment and GPU allocations needed to scale. But for many enterprises, the real challenge is getting from racked hardware to production AI agents that deliver real business value safely, predictably, and on your timeline.Over the last couple of years, I’ve helped many enterprises move from experimenting with standalone models to building compound, autonomous agentic systems. Unlike a traditional application that follows deterministic code paths written and reviewed ahead of time, an AI agent is a",
+        "summary_vi": "When it comes to scaling AI, a lot of the conversation centers on budget—how to secure the investment and GPU allocations needed to scale. But for many enterprises, the real challenge is getting from ",
+        "title": "How open hybrid infrastructure powers the agentic era"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "https://www.redhat.com/en/blog/introducing-model-customization-studio-agent-guided-experience-purpose-built-models": {
+      "entry": {
+        "category": "virt",
+        "id": "https://www.redhat.com/en/blog/introducing-model-customization-studio-agent-guided-experience-purpose-built-models",
+        "link": "https://www.redhat.com/en/blog/introducing-model-customization-studio-agent-guided-experience-purpose-built-models",
+        "relevance": 3,
+        "source": "Red Hat Blog",
+        "summary": "Model Customization Studio, available as a Developer Preview in Red Hat OpenShift AI 3.6, brings data ingestion, synthetic data generation, model training, and evaluation into a single workflow. You can create purpose-built, domain-specific models through a visual interface or a guided conversation with an agent.Our first focus is task-specific small language models (SLMs) that replace selected frontier model calls in agentic workflows. As an example, a support agent could use a specialized model to classify and route requests, reserving a larger model for broader reasoning.NVIDIA research sup",
+        "summary_vi": "Model Customization Studio, available as a Developer Preview in Red Hat OpenShift AI 3.6, brings data ingestion, synthetic data generation, model training, and evaluation into a single workflow. You c",
+        "title": "Introducing Model Customization Studio: An agent-guided experience for purpose-built models"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "https://www.redhat.com/en/blog/why-sustainable-speed-not-machine-speed-should-be-it-securitys-goal": {
+      "entry": {
+        "category": "virt",
+        "id": "https://www.redhat.com/en/blog/why-sustainable-speed-not-machine-speed-should-be-it-securitys-goal",
+        "link": "https://www.redhat.com/en/blog/why-sustainable-speed-not-machine-speed-should-be-it-securitys-goal",
+        "relevance": 3,
+        "source": "Red Hat Blog",
+        "summary": "Enterprise IT loves a good slogan. For years, enterprise IT wore “move fast and break things” as a badge of honor. It stood for disruptive innovation and the capacity to take risks to enhance operations. Today, as generative and agentic AI reshape both software development and cyberattacks, this phrase has evolved to “move at machine speed and break things.”The logic is easy to follow. AI models are discovering open source vulnerabilities at a pace human teams simply cannot match. In a single October run, OpenAI’s autonomous security pipeline produced 948 working Linux privilege esca",
+        "summary_vi": "Enterprise IT loves a good slogan. For years, enterprise IT wore “move fast and break things” as a badge of honor. It stood for disruptive innovation and the capacity to take risks to enhance operatio",
+        "title": "Why sustainable speed, not machine speed, should be IT security’s goal"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
     "https://www.sigarch.org/?p=120539": {
       "entry": {
         "category": "research",
@@ -788,18 +970,57 @@
       },
       "first_seen": "2026-12-14T23:29:49.435309+00:00"
     },
-    "oai:arXiv.org:2602.04847v4": {
+    "oai:arXiv.org:2410.17928v2": {
       "entry": {
         "category": "research",
-        "id": "oai:arXiv.org:2602.04847v4",
-        "link": "https://arxiv.org/abs/2602.04847",
-        "relevance": 4,
-        "source": "arXiv cs.PF (Performance)",
-        "summary": "arXiv:2602.04847v4 Announce Type: replace \nAbstract: Emerging systems, such as superconducting and neuromorphic, are driving a new computing era with design requirements increasingly diverging from conventional systems. These rapidly evolving design spaces require early design-space exploration (DSE) to quickly identify promising performance-cost trade-offs. While conventional systems benefit from mature toolchains, emerging systems lack comparable support. Existing frameworks often hard-wire system assumptions that restrict each to specialized workloads, metrics, and technologies, and lack the automated sweeping and visible metric aggregation that support fast DSE, poorly adapting to emerging systems. Moreover, building new cost models adds considerable design overhead, reinventing the wheel for each emerging system. To fill this gap, we introduce Architecture-Graph (A-Graph), a graph that adapts to represent emerging systems, customizing system stacks (e.g., application, software, architecture, and circuit) for cost modeling via graph traversal. A-Graph is realized through Archx for exploring the large architecture design space via automated design sweeping and scope-based metric retrieval. Together, they form a framework to build cost models for fast DSE by separating cost aggregation from performance models. A-Graph and Archx facilitate usability in three key aspects: A-Graph supports workload, metric, and technology adaption, represented in a single, unified graph, unlocking flexibility. Archx automatically generates and sweeps modular design points under user constraints, improving programmability. Archx adopts scope-based metric retrieval and aggregation exposure, reporting cost at any user-defined hierarchy, highlighting explainability. We conduct case studies of emerging and conventional, achieving high fidelity and showcasing usability. Overall, A-Graph and Archx unlock cost modeling for fast, accurate DSE of emerging systems.",
-        "summary_vi": "Emerging computing platforms, such as neuromorphic and superconducting hardware, lack mature software toolchains for early hardware design-space exploration. A-Graph addresses this by using an event-based graph representation to construct flexible performance and cost models across non-traditional computer architectures.",
-        "title": "A-Graph: Using an Event-Based Graph to Build Cost Models for Emerging Systems"
+        "id": "oai:arXiv.org:2410.17928v2",
+        "link": "https://arxiv.org/abs/2410.17928",
+        "relevance": 3,
+        "source": "arXiv cs.OS (Operating Systems)",
+        "summary": "arXiv:2410.17928v2 Announce Type: replace \nAbstract: Heap-based exploits that leverage memory management errors continue to pose a significant threat to application security. The root causes of these vulnerabilities are the memory management errors within applications, however various hardened allocator designs have been proposed as mitigation. A common feature of these designs is the strategic decision to store heap metadata separately from the application data in use, thereby reducing the risk of metadata corruption leading to security breaches. Despite their potential benefits, hardened allocators have not been widely adopted in real-world applications. The primary barrier to their adoption is the performance overheads they introduce. These overheads can negatively impact the efficiency and speed of applications, which is a critical consideration for developers and system administrators. Having learned from previous implementations, we developed SJMalloc, a general-purpose, high-performance allocator that addresses these concerns. SJMalloc stores its metadata out-of-band, away from the application's data on the heap. Through multiple novel design decisions, SJMalloc still achieves comparable performance to modern allocators and outperforms several of them in some workloads. Furthermore, SJMalloc exposes the standard POSIX allocation API and can be deployed as a replacement for the system allocator without requiring changes to existing applications.",
+        "summary_vi": "arXiv:2410.17928v2 Announce Type: replace \nAbstract: Heap-based exploits that leverage memory management errors continue to pose a significant threat to application security. The root causes of these ",
+        "title": "SJMalloc: the security-conscious, fast, thread-safe and memory-efficient heap allocator"
       },
-      "first_seen": "2026-12-16T01:35:44.913053+00:00"
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2509.06794v2": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2509.06794v2",
+        "link": "https://arxiv.org/abs/2509.06794",
+        "relevance": 3,
+        "source": "arXiv cs.PL (Programming Languages)",
+        "summary": "arXiv:2509.06794v2 Announce Type: replace \nAbstract: Recent deep learning workloads increasingly push computational demand beyond what current memory systems can sustain, with many kernels stalling on data movement rather than computation. While modern dataflow accelerators incorporate on-chip streaming to mitigate off-chip bandwidth limitations, existing programming models struggle to harness these capabilities effectively. Low-level interfaces provide fine-grained control but impose significant development overhead, whereas high-level tile-based languages abstract away communication details, restricting optimization and forcing compilers to reconstruct the intended dataflow from the frontend program.\n We present Dato, a Python-embedded, task-based programming model for reconfigurable dataflow accelerators that elevates data communication and sharding to first-class type constructs. Developers express programs as a graph of tasks connected via explicit stream types, with sharded inputs specified using layout types. These tasks are first mapped virtually onto the accelerator's spatial fabric, after which the compiler produces a physical mapping that respects hardware constraints. Experimental results on both AMD Ryzen AI NPU and Alveo FPGA devices demonstrate that Dato achieves high performance while significantly reducing the burden of writing optimized code. On the NPU, Dato attains up to 75% hardware utilization for GEMM and delivers a 3.58$\\times$ speedup on attention kernels compared to a state-of-the-art commercial framework. On the FPGA, Dato surpasses leading frameworks in performance when generating custom systolic arrays, achieving 98% of the theoretical peak performance.",
+        "summary_vi": "arXiv:2509.06794v2 Announce Type: replace \nAbstract: Recent deep learning workloads increasingly push computational demand beyond what current memory systems can sustain, with many kernels stalling on",
+        "title": "Dato: A Task-Based Programming Model for Dataflow Accelerators"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2604.19657v4": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2604.19657v4",
+        "link": "https://arxiv.org/abs/2604.19657",
+        "relevance": 3,
+        "source": "arXiv cs.OS (Operating Systems)",
+        "summary": "arXiv:2604.19657v4 Announce Type: replace-cross \nAbstract: AI agents promise to serve as general-purpose personal assistants for their users, which requires them to have access to private user data. This poses a serious privacy risk: an AI model may hallucinate or make mistakes, and adversaries may attack it (e.g., via prompt injection) to exfiltrate user data.\n This paper presents GAAP (Guaranteed Accounting for Agent Privacy), an execution environment for AI agents that guarantees confidentiality for private user data. GAAP's goal is to support personalized, per-user policies while keeping the required amount of user interaction low, and it achieves that by developing a permissions database that persistently stores allowed data disclosures (i.e., which data items can be disclosed to external parties). To make this permissions database usable, GAAP precisely tracks and identifies data disclosures, introducing a planning language with a selective disclosure multi-shot capability, a framework to capture tool call data disclosure properties, and a disclosure log that enables tracking indirect data flows through external services. Our evaluation confirms that GAAP blocks all data disclosure attacks from a broad suite, including those that make other state-of-the-art systems such as Codex and Conseca disclose private user data to untrusted parties, with only up to a 5% drop in task completion.",
+        "summary_vi": "arXiv:2604.19657v4 Announce Type: replace-cross \nAbstract: AI agents promise to serve as general-purpose personal assistants for their users, which requires them to have access to private user data. T",
+        "title": "An AI Agent Execution Environment to Safeguard User Data"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2607.01363v2": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2607.01363v2",
+        "link": "https://arxiv.org/abs/2607.01363",
+        "relevance": 3,
+        "source": "arXiv cs.PL (Programming Languages)",
+        "summary": "arXiv:2607.01363v2 Announce Type: replace \nAbstract: When runtime verification is used to monitor safety-critical systems, it is essential that monitoring code behaves correctly. The Copilot runtime verification framework pursues this goal by automatically generating C monitor programs from a high-level DSL embedded in Haskell. In safety-critical domains, every piece of deployed code must be accompanied by an assurance argument that is convincing to human auditors. However, it is difficult for auditors to determine with confidence that a compiled monitor cannot crash and implements the behavior required by the Copilot semantics.\n In this paper we describe CopilotVerifier, which runs alongside the Copilot compiler, generating a proof of correctness for the compiled output. The proof establishes that a given Copilot monitor and its compiled form produce equivalent outputs on equivalent inputs, and that they either crash in identical circumstances or cannot crash. The proof takes the form of a bisimulation broken down into a set of verification conditions. We leverage two pieces of SMT-backed technology: the Crucible symbolic execution library for LLVM and the What4 solver interface library. Our results demonstrate that dramatically increased compiler assurance can be achieved at moderate cost by building on existing tools. This paves the way to our ultimate goal of generating formal assurance arguments that are convincing to human auditors.",
+        "summary_vi": "arXiv:2607.01363v2 Announce Type: replace \nAbstract: When runtime verification is used to monitor safety-critical systems, it is essential that monitoring code behaves correctly. The Copilot runtime v",
+        "title": "Trustworthy runtime verification via bisimulation (Extended experience report)"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
     },
     "oai:arXiv.org:2607.16372v4": {
       "entry": {
@@ -814,6 +1035,58 @@
       },
       "first_seen": "2026-12-14T23:29:49.435309+00:00"
     },
+    "oai:arXiv.org:2609.04523v3": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2609.04523v3",
+        "link": "https://arxiv.org/abs/2609.04523",
+        "relevance": 3,
+        "source": "arXiv cs.PF (Performance)",
+        "summary": "arXiv:2609.04523v3 Announce Type: replace-cross \nAbstract: Designing and authoring high-performance custom kernels for accelerators is a complex task that requires deep hardware-level expertise. Large Language Models (LLM) can be leveraged together with real-time compiler feedback to build agentic systems for kernel generation. In this work, we present MaxKernel, a multi-agent system that implements three distinct paradigms for TPU kernel development: (1) a Human-in-the-Loop (HITL) agent for collaborative, step-by-step design; (2) an Autonomous (Auto) agent that executes a fully automated, metric/trace-driven optimization loop; and (3) a Graph-Based Autonomous Search that scales the Auto agent for global exploration of the design space. All three paradigms leverage a shared pool of specialized sub-agents to handle planning, implementation, self-debugging, testing, and hardware profiling. We evaluate MaxKernel on JaxBench, a comprehensive suite of 50 diverse kernel tasks for TPUs, alongside complex, real-world workloads from state-of-the-art open-source models. We demonstrate that MaxKernel consistently generates highly optimized implementations, matching expert hand-tuned baselines and delivering significant performance across the benchmark. Our agent is open-sourced and available https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/MaxKernel.",
+        "summary_vi": "arXiv:2609.04523v3 Announce Type: replace-cross \nAbstract: Designing and authoring high-performance custom kernels for accelerators is a complex task that requires deep hardware-level expertise. Large",
+        "title": "MaxKernel: Agentic Kernel Generation for TPUs"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2609.33477v2": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2609.33477v2",
+        "link": "https://arxiv.org/abs/2609.33477",
+        "relevance": 3,
+        "source": "arXiv cs.PF (Performance)",
+        "summary": "arXiv:2609.33477v2 Announce Type: replace-cross \nAbstract: Hybrid LLMs interleave full-attention layers with linear-attention layers to reduce long-context inference cost, but this structure complicates prefix caching. Full-attention KV caches are token-addressable, whereas linear-attention layers maintain recurrent states that cannot be rolled back to arbitrary prefix boundaries. Existing systems materialize recurrent-state checkpoints, restricting prefix reuse to checkpoint-aligned positions.\n We present SuffixReplay, the first prefix caching system that lets hybrid LLMs reuse cached prefixes at every cache-supported page boundary without materializing recurrent-state checkpoints. Our key insight is to just let linear states forget the distant past. Modern linear-attention mechanisms use recurrent decay and gating to attenuate the influence of old inputs. Therefore, instead of checkpointing every prefix boundary, SuffixReplay approximates the state at a matched boundary by replaying only a recent suffix of the layer's input hidden states, which we retain as anchors. At the algorithmic level, SuffixReplay combines layer-wise and token-wise anchor sparsity with a bounded replay budget to control storage, computation, and quality. At the system level, it uses an independently managed anchor sidecar and a pipelined replay path to overlap anchor movement and state reconstruction with the native serving pipeline. We evaluate SuffixReplay on three hybrid LLMs: OLMo-Hybrid-7B, Qwen3.5-4B, and Qwen3.6-27B-FP8. Across these models, SuffixReplay retains 91.4-100% of full-prefill quality on average across LongBench and RULER, while using only 0.36-0.51x the amortized per-token storage of SGLang's default 8192-token checkpoint cache. Integrated into SGLang, SuffixReplay reduces median TTFT by 15-70% on branching workloads, sustains 2.3-4.3x SGLang's throughput when the working set exceeds HBM, and matches SGLang on high-hit continuation traffic.",
+        "summary_vi": "arXiv:2609.33477v2 Announce Type: replace-cross \nAbstract: Hybrid LLMs interleave full-attention layers with linear-attention layers to reduce long-context inference cost, but this structure complicat",
+        "title": "Just Let Linear States Forget the Distant Past: Prefix Caching via Suffix Replay for Hybrid LLMs"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2610.37307v4": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2610.37307v4",
+        "link": "https://arxiv.org/abs/2610.37307",
+        "relevance": 3,
+        "source": "arXiv cs.PF (Performance)",
+        "summary": "arXiv:2610.37307v4 Announce Type: replace \nAbstract: Edge devices increasingly co-run large language models (LLMs) with continuous sensor-processing tasks in a two-rate feedback loop: foreground tasks must process observations by tight deadlines, and LLM outputs must arrive while those observations remain fresh. Because CPUs and accelerators share unified-memory bandwidth, concurrent LLM inference can delay foreground tasks past their deadlines even with spare compute. Yet, aggregate bandwidth is a poor indicator of when foreground tasks are stalled, and pausing inference can stretch a request across more sensor frames and delay its output past the freshness deadline. We present EdgePace, a bandwidth-aware runtime that inserts safe suspension points across prefill and decode, monitors foreground memory demand and stalls at low cost, and schedules inference by contention risk, deadline slack, and output freshness. Evaluated on a OnePlus 13 and three Jetson platforms over multi-camera processing and robotic tracking, EdgePace reduces foreground deadline misses by 24.1%--96.1% over unmanaged inference while retaining 64.9%--98.5% of throughput, with all outputs meeting freshness deadlines. Compared against state-of-the-art scheduler on a matched Llama-3.1-8B model, EdgePace consistently achieves larger relative miss reductions and task-quality gains across three platforms while avoiding regressions under intermittent workloads.",
+        "summary_vi": "arXiv:2610.37307v4 Announce Type: replace \nAbstract: Edge devices increasingly co-run large language models (LLMs) with continuous sensor-processing tasks in a two-rate feedback loop: foreground tasks",
+        "title": "EdgePace: Deadline- and Freshness-Aware LLM Scheduling on Unified-Memory Platforms"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2611.01225v2": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2611.01225v2",
+        "link": "https://arxiv.org/abs/2611.01225",
+        "relevance": 3,
+        "source": "arXiv cs.OS (Operating Systems)",
+        "summary": "arXiv:2611.01225v2 Announce Type: replace-cross \nAbstract: The evaluation of learned memory-forensic triage depends on the reliability of provenance-assigned labels, particularly when benign snapshots lack documented independent verification. We study what label-signal mismatch leaves unestablished in the evaluation, calibration and abstention of graph neural networks. The audit pipeline combines typed graphs from Volatility 3 output, a temperature-scaled graph isomorphism network with edge features (GINE), two one-class encoders and an abstention mechanism. On MalVol-25 no benign-labelled snapshot has a recorded verification, and a rule layer rates 11 of 15 descriptive controls HIGH or CRITICAL, against 14 of 15 infected captures. Across 14 matched pairs, logistic regression over graph-level attributes, refitted per held-out pair, orders 11 correctly; the GINE was scored in-sample only (win/tie/loss 9/4/1), so a benefit of graph learning is neither shown nor excluded. The fusion path issues no decisive verdict on any of 43 snapshots, with or without its uncertainty gates; its recognition floor and triage band were not ablated. On CIC-MalMem-2022 every row of both classes records an injection, which is therefore uninformative, while the mean number of DLLs per process reaches AUROC 0.9971 with malware families held out and benign rows ungrouped: a shortcut candidate, not detection evidence. In the Sihwail et al. (2021) sample, the injection indicator fires on 516 of 966 benign-labelled observations. These findings motivate seven reporting artefacts for auditing label quality, construct validity, calibration and abstention. The contribution is an evaluation methodology rather than a claim of improved malware detection.",
+        "summary_vi": "arXiv:2611.01225v2 Announce Type: replace-cross \nAbstract: The evaluation of learned memory-forensic triage depends on the reliability of provenance-assigned labels, particularly when benign snapshots",
+        "title": "When Benign Is Unverified: Label-Signal Mismatch and Abstention-First Triage in Graph-Based Memory Forensics"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
     "oai:arXiv.org:2611.04222v2": {
       "entry": {
         "category": "research",
@@ -826,6 +1099,19 @@
         "title": "GC-MoE: Overlapping Expert-Parallel Token Dispatch with FP8/FP4 Grouped GEMM via Disjoint Execution Partitions"
       },
       "first_seen": "2026-12-14T23:29:49.435309+00:00"
+    },
+    "oai:arXiv.org:2611.18754v2": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2611.18754v2",
+        "link": "https://arxiv.org/abs/2611.18754",
+        "relevance": 3,
+        "source": "arXiv cs.OS (Operating Systems)",
+        "summary": "arXiv:2611.18754v2 Announce Type: replace \nAbstract: Optimized CUDA kernels can pass testing while retaining subtle memory and concurrency bugs. We present KernelArmor, an agentic framework that combines LLM-generated annotations with an extended SMT verifier to establish memory and thread safety under explicit contracts. KernelArmor can reason about kernels with advanced CUDA features, such as tensor cores, packed accesses, warp synchronization, asynchronous copies, and library calls, returning source-level diagnostics to guide verification and repair. Across 740 instances containing 1,370 production-grade CUDA kernels, it reports potential bugs in 78.6% of instances and establishes safety for 11.4%, outperforming the evaluated state-of-the-art tools in detection coverage, identifying 100% of cuCatch memory-safety bugs and all in-scope cuHadron races. Integrated into an agentic optimization loop, KernelArmor produces verified kernels in all 77 trajectories while retaining 99% of the unconstrained geometric-mean speedup.",
+        "summary_vi": "arXiv:2611.18754v2 Announce Type: replace \nAbstract: Optimized CUDA kernels can pass testing while retaining subtle memory and concurrency bugs. We present KernelArmor, an agentic framework that combi",
+        "title": "KernelArmor: End-to-End Agentic System for Establishing Memory and Thread Safety for CUDA"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
     },
     "oai:arXiv.org:2611.30542v2": {
       "entry": {
@@ -2257,6 +2543,19 @@
       },
       "first_seen": "2026-12-16T09:39:30.930043+00:00"
     },
+    "oai:arXiv.org:2612.22986v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.22986v1",
+        "link": "https://arxiv.org/abs/2612.22986",
+        "relevance": 3,
+        "source": "arXiv cs.DC (Distributed and Parallel Computing)",
+        "summary": "arXiv:2612.22986v1 Announce Type: new \nAbstract: The energy a deployed vision model consumes is determined jointly by its architecture and by the GPU it runs on---yet designing models for a target device today requires measuring candidates on that device. We present MOSA (Measure Once, Search Anywhere), a hardware-aware model-design framework whose energy oracle is measured once, on a pool of reference GPUs, and thereafter transfers to unseen devices without any further profiling. A PCA-based anomaly router decides from hardware specifications alone whether a target GPU should be served by a gradient-boosted tree or by an ensemble of tabular transformers, keeping cross-GPU energy prediction below 10% MAPE on devices unseen during training. Accuracy is estimated without any candidate training via a log z-score ensemble of zero-cost proxies. Together, the two surrogates allow a multi-objective evolutionary search to operate under a hard Joule budget for a GPU the practitioner does not yet own, returning Pareto-optimal ConvNets in under 30 minutes on a single workstation. Trained on ImageNet-1K under a unified recipe, the discovered models consume roughly 40% less energy at matched accuracy---or gain 2.5% top-1 accuracy at matched energy---relative to strong efficient baselines.",
+        "summary_vi": "arXiv:2612.22986v1 Announce Type: new \nAbstract: The energy a deployed vision model consumes is determined jointly by its architecture and by the GPU it runs on---yet designing models for a target dev",
+        "title": "Measure Once, Search Anywhere: Cross-GPU Energy Prediction for Sustainable Model Design"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
     "oai:arXiv.org:2612.22987v1": {
       "entry": {
         "category": "research",
@@ -2270,6 +2569,45 @@
       },
       "first_seen": "2026-12-16T09:39:30.930043+00:00"
     },
+    "oai:arXiv.org:2612.22988v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.22988v1",
+        "link": "https://arxiv.org/abs/2612.22988",
+        "relevance": 3,
+        "source": "arXiv cs.DC (Distributed and Parallel Computing)",
+        "summary": "arXiv:2612.22988v1 Announce Type: new \nAbstract: Large Language Model (LLM) inference engines avoid redundant prompt computation by caching Key-Value (KV) activations across shared sequence prefixes. While prefix caching reduces latency on a single GPU instance, its hit rate drops when multiple workers sit behind a stateless load balancer. Because round-robin and least-connection proxies assign each HTTP request independently, a multi-turn request reaches the replica holding its prior KV cache with probability $P = 1/K$ across $K$ workers. In an 8-replica cluster, 87.5% of multi-turn requests miss the local cache, forcing the assigned GPU to recompute prior prompt tokens and increasing Time-To-First-Token (TTFT).\n We present Episod, an asynchronous reverse-proxy gateway in Rust that routes multi-turn requests to the replica holding their cached KV state. Episod hashes session identifiers (x-episod-session) or shared prompt prefixes onto a consistent hash ring of weighted virtual nodes. Under stable cluster membership, Episod maintains replica affinity ($P \\approx 1 - \\epsilon$) and uses health-checking circuit breakers to route around failed workers. In a 4-worker analytical model with a 4,096-token shared prefix and 512 tokens per turn, Episod raises prefix cache hit rates from 25.0% to 98.2%, reduces Turn 2 TTFT from 865 ms to 104 ms (-88.0%), and cuts prefill FLOPs by 75.9%. In live HTTP/SSE socket benchmarks against a local inference engine, Episod adds 1 ms of proxy latency while reducing Turn 2 and Turn 3 TTFT by 47.5% and 54.5%.",
+        "summary_vi": "arXiv:2612.22988v1 Announce Type: new \nAbstract: Large Language Model (LLM) inference engines avoid redundant prompt computation by caching Key-Value (KV) activations across shared sequence prefixes. ",
+        "title": "Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.22993v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.22993v1",
+        "link": "https://arxiv.org/abs/2612.22993",
+        "relevance": 3,
+        "source": "arXiv cs.DC (Distributed and Parallel Computing)",
+        "summary": "arXiv:2612.22993v1 Announce Type: new \nAbstract: Balanced k-way hypergraph partitioning is a key preprocessing step in many applications. High-quality multilevel partitioners require the entire hypergraph in internal memory, which is impossible for very large instances and unaffordable when a partition is needed in a tiny fraction of the time of the computation it enables. Streaming algorithms address both regimes, but current streaming hypergraph partitioners operate in the vertex-stream model, in which each vertex arrives together with the list of its incident nets. We present HedgeStream, a streaming algorithm for the hyperedge-stream model that consumes hMetis-format inputs directly, in one sequential pass over the file per streaming pass. HedgeStream replaces exact per-vertex block affinities by fixed-capacity Misra-Gries sketches, so that its persistent state grows with the number of vertices plus an additive term in the number of blocks, independent of the number of nets and pins; only a first-pass buffer that holds the pins of a constant number of hyperedges temporarily adds to this. The per-vertex state is the smaller one once nets outnumber vertices several times over (between two- and five-fold at the constants of our implementation); below that, the per-net state of the vertex-stream tools stays smaller. The model is thus more than a different stream order: it shifts the memory dependence from the nets to the vertices. On 310 benchmark hypergraphs and six values of k, a single pass of HedgeStream improves connectivity over the state-of-the-art vertex-stream algorithm FREIGHT by a factor of 1.51 and cut-net by 1.15 in geometric mean, at about three times FREIGHT's time per pin; on average it also outperforms two in-memory partitioners at a fraction of their time and memory: HYPE on both objectives, and SIGHP in connectivity, driven by the sparse-matrix family.",
+        "summary_vi": "arXiv:2612.22993v1 Announce Type: new \nAbstract: Balanced k-way hypergraph partitioning is a key preprocessing step in many applications. High-quality multilevel partitioners require the entire hyperg",
+        "title": "Balanced Hypergraph Partitioning in the Hyperedge-Stream Model"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.23000v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23000v1",
+        "link": "https://arxiv.org/abs/2612.23000",
+        "relevance": 3,
+        "source": "arXiv cs.DC (Distributed and Parallel Computing)",
+        "summary": "arXiv:2612.23000v1 Announce Type: new \nAbstract: Batching amortizes approval costs, but repeated recipients still induce redundant address transmission and balance updates. Aggre- gating payments naively changes the ordered object that signers approved and can erase record-level auditability. We present an execution transformation that decodes a batch-local recipient dictionary, authenticates the original flat or indexed Merkle commit- ment, and coalesces balance writes while retaining every ordered settlement event. A conditional refinement theorem establishes equality of the authorized ledger transition and event payloads. A matched Solidity implementation preserves the inherited direct executor and independently disables encoding compression and write coalescing. On a four-node FISCO-BCOS network, 480 confirmatory workloads and 48 state/order robustness workloads separate the two mechanisms. At 1024 obligations and 102 dis- tinct recipients, the combined method reduces lifecycle gas by 54.33% with a flat commitment and 44.93% with a reconstructed Merkle root; execution-input bytes fall by 41.63%. Encoding alone increases gas, and all-unique recipients expose transformation overhead. A choice rule frozen before confirmation avoids observed regressions on the tested matrix by retaining direct execution outside a conservative reuse region. Results concern synthetic workloads and a closed application ledger on one host; external-token behavior and other gas schedules require separate validation.",
+        "summary_vi": "arXiv:2612.23000v1 Announce Type: new \nAbstract: Batching amortizes approval costs, but repeated recipients still induce redundant address transmission and balance updates. Aggre- gating payments naiv",
+        "title": "Preserving batch authorization under recipient aggregation"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
     "oai:arXiv.org:2612.23002v1": {
       "entry": {
         "category": "research",
@@ -2282,6 +2620,19 @@
         "title": "Stochastic Entropy-Regularized Deep Reinforcement Learning for TCP Congestion Control"
       },
       "first_seen": "2026-12-16T09:39:30.930043+00:00"
+    },
+    "oai:arXiv.org:2612.23004v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23004v1",
+        "link": "https://arxiv.org/abs/2612.23004",
+        "relevance": 3,
+        "source": "arXiv cs.DC (Distributed and Parallel Computing)",
+        "summary": "arXiv:2612.23004v1 Announce Type: new \nAbstract: Geospatial data is the foundation of modern GIScience. On one hand, with the rapid growth and advancement of sensing technologies (e.g., remote sensing, social sensing), the volume of geospatial data has increased exponentially, reaching unprecedented spatial and temporal granularity and scale. On the other hand, with the growing advancement of AI, geospatial foundation models and large-scale geocomputation, there is an increasing demand to efficiently manage and leverage these large geospatial datasets within scalable computational systems. Consequently, the storage efficiency and input/output (I/O) efficiency of geospatial data formats are becoming increasingly important for improving both storage utilization and computational performance. This paper evaluates the storage and I/O efficiency of commonly used geospatial data formats by 1) assessing their theoretical efficiency based on data representation and access patterns; and 2) evaluate their performance using representative data samples. Our results show that, despite the well-established open-source geospatial ecosystem of current geospatial data formats, there remain inefficiencies in both storage and I/O of the current geospatial data formats. These findings highlight the need for improved data format design and suggest potential directions for developing more efficient and scalable geospatial data representations in computer system.",
+        "summary_vi": "arXiv:2612.23004v1 Announce Type: new \nAbstract: Geospatial data is the foundation of modern GIScience. On one hand, with the rapid growth and advancement of sensing technologies (e.g., remote sensing",
+        "title": "Evaluating Storage and I/O Efficiency of Geospatial Data Formats"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
     },
     "oai:arXiv.org:2612.23007v1": {
       "entry": {
@@ -2308,6 +2659,19 @@
         "title": "QSTSENet: Lightweight Quantum Hybrid Architecture for EEG-based Cognitive Workload Detection"
       },
       "first_seen": "2026-12-16T09:39:30.930043+00:00"
+    },
+    "oai:arXiv.org:2612.23013v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23013v1",
+        "link": "https://arxiv.org/abs/2612.23013",
+        "relevance": 3,
+        "source": "arXiv eess.SP (Signal Processing)",
+        "summary": "arXiv:2612.23013v1 Announce Type: new \nAbstract: Post-step RF plasma impedance matching in a bounded tunable network must reacquire low reflection despite measurement corruption and nominal-to-actual network mismatch. This paper proposes an Observation-Adaptive Annealed Local Micro-Genetic Algorithm (OBS-ALMGA) for a simulated 13.56-MHz L network. It retains Original ALMGA's warm-start, current-state-centered 12-member structure but regulates local actuator-search scale from recent measured-objective progression, using only scalar reflected-power feedback and applied capacitor state. Under high Gaussian noise and run-wise-fixed random Lm/Lt mismatch, OBS attains 97.56%/95.45% strict success at +/-5% and +/-10%, versus 88.61%/87.90% for Original and 82.17%/64.44% for calibrated model-based FF+PI. Paired OBS-Original success gains are 7.17-8.95 percentage points and mean recovery reductions are 275.2-361.6 plant evaluations across mismatch tiers. The benefit is broad rather than universal: recursive measurement drift slows OBS recovery, and severe P03 cells retain a small disadvantage. Evidence is simulation-only, uncertainty is fixed within each run, and evaluation count is not physical matching time.",
+        "summary_vi": "arXiv:2612.23013v1 Announce Type: new \nAbstract: Post-step RF plasma impedance matching in a bounded tunable network must reacquire low reflection despite measurement corruption and nominal-to-actual ",
+        "title": "Observation-Adaptive Annealed Local Micro-Genetic Optimization for Robust RF Plasma Impedance Matching"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
     },
     "oai:arXiv.org:2612.23025v1": {
       "entry": {
@@ -2413,6 +2777,71 @@
       },
       "first_seen": "2026-12-16T09:39:30.930043+00:00"
     },
+    "oai:arXiv.org:2612.23110v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23110v1",
+        "link": "https://arxiv.org/abs/2612.23110",
+        "relevance": 3,
+        "source": "arXiv cs.AR (Computer Architecture)",
+        "summary": "arXiv:2612.23110v1 Announce Type: new \nAbstract: Current deployment frameworks for extreme-edge hardware accelerators generate mapping schedules tailored to fixed Deep Neural Network (DNN) architectures and input dimensions. Unfortunately, these approaches cannot support the runtime computational variability of emerging adaptive AI applications, where tensor shapes and operator parameters change dynamically. To address this challenge, we present Edge Dynamic Mapper (EDMA), a lightweight on-device mapping engine that generates execution schedules for dynamic DNN operators on extreme-edge accelerators. Given runtime tensor dimensions, EDMA first determines a memory-feasible main tile with a throughput-driven greedy search guided by a learned cost model, occupying only \\SI{116}{\\byte} of memory. In a second stage, the engine optimizes tile order to maximize data reuse and minimize memory transfers. We evaluate EDMA on an extreme-edge platform comprising an 8-core RISC-V accelerator with \\SI{256}{\\kilo \\byte} of scratchpad memory. Across convolutional workloads, EDMA identifies schedules with throughput comparable to exhaustive and state-of-the-art search methods while requiring $6$--$12\\times$ fewer schedule evaluations. On end-to-end dynamic DNN inference, it outperforms state-of-the-art dynamic mappers by $1.65$--$5.81\\times$ while remaining within $10.9\\%$ of static deployments, incurring only $4.3\\%$ runtime overhead.",
+        "summary_vi": "arXiv:2612.23110v1 Announce Type: new \nAbstract: Current deployment frameworks for extreme-edge hardware accelerators generate mapping schedules tailored to fixed Deep Neural Network (DNN) architectur",
+        "title": "EDMA: An On-device Dynamic Neural Network Mapping Engine for Extreme-edge Accelerators"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.23188v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23188v1",
+        "link": "https://arxiv.org/abs/2612.23188",
+        "relevance": 3,
+        "source": "arXiv eess.SP (Signal Processing)",
+        "summary": "arXiv:2612.23188v1 Announce Type: new \nAbstract: Unlike conventional radar systems, where a deterministic waveform is typically designed and repeatedly transmitted, future sensing systems are expected to employ stochastic waveforms to enable integrated sensing and communications. Motivated by this, we investigate the optimal stochastic waveform for MIMO detection, aiming to maximize the waveform-averaged target detection probability under average power constraints. We prove that the optimal transmit covariance matrix necessarily exhibits a unique rank-one spatial structure aligned with the steering vector in target direction; the optimal power distribution is uniquely characterized by either a single mass point or an on-off distribution with two mass points, depending on the false-alarm requirement and power budget. Furthermore, the optimal waveform retains freedom in its temporal direction, which can be exploited to convey communication information without compromising its detection optimality.",
+        "summary_vi": "arXiv:2612.23188v1 Announce Type: new \nAbstract: Unlike conventional radar systems, where a deterministic waveform is typically designed and repeatedly transmitted, future sensing systems are expected",
+        "title": "Optimal Stochastic Waveform for MIMO Detection"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.23366v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23366v1",
+        "link": "https://arxiv.org/abs/2612.23366",
+        "relevance": 3,
+        "source": "arXiv cs.AR (Computer Architecture)",
+        "summary": "arXiv:2612.23366v1 Announce Type: new \nAbstract: Vector processors with reduced-precision floating-point support are a promising architectural paradigm to accelerate modern AI workloads on board autonomous space systems, due to their favorable balance between programmability, performance, and energy efficiency. However, radiation-induced single-event effects (SEEs) challenge reliable AI execution on such processors. Applying conventional component-wise or coarse-grained fault-tolerance techniques based on Error Correcting Code (ECC) and Dual/Triple Modular Redundancy (DMR/TMR) incur substantial area and power overhead. We present relSpatz, a low-cost end-to-end fault-tolerant RISC-V vector cluster based on three techniques. First, we introduce end-to-end protection of the vector memory-access path, combining ECC-protected payload and transaction fields, without per-component re-encoding or re-voting, and applying TMR only to handshakes. Second, we introduce a reduced-precision FPU shadow checker that computes and checks floating-point operations at lower precision, while retaining the original dynamic range. This reduces FPU-protection area overhead by 64% compared with bit-exact full DMR, while tolerating small numerical deviations absorbed by AI algorithms. Third, we protect the low-footprint scalar core with TMR and the instruction-cache hierarchy with parity. relSpatz reduces dangerous fault outcomes by 99.9% over the unprotected Spatz baseline, introducing only 33.3% area overhead with a maximum-frequency degradation of only 8% and less than 10% throughput degradation on fault-free MatMul execution. Compared to a conventional component-wise protection design with full FPU duplication, ECC protection on memory elements, and TMR on control blocks, relSpatz reduces area by 16.1% and reduces power consumption on dense AI kernels by up to 31.5%.",
+        "summary_vi": "arXiv:2612.23366v1 Announce Type: new \nAbstract: Vector processors with reduced-precision floating-point support are a promising architectural paradigm to accelerate modern AI workloads on board auton",
+        "title": "relSpatz: A Low-Cost End-to-End Fault-Tolerant RISC-V Vector Cluster for AI in Space"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.23383v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23383v1",
+        "link": "https://arxiv.org/abs/2612.23383",
+        "relevance": 3,
+        "source": "arXiv cs.NI (Computer Networking)",
+        "summary": "arXiv:2612.23383v1 Announce Type: new \nAbstract: O-RAN moves closed-loop control into xApps that operate on near-real-time timescales, where a flawed policy can degrade live key performance indicators (KPIs) within milliseconds. Operators still approve these xApps through offline validation and staged rollout spanning days to weeks, and the physical network keeps drifting while they wait. A digital twin (DT) is the natural place to test a candidate policy, yet prior DTs pursue fidelity and go stale within one coherence interval. Our insight is that an operational DT must be both accurate and fresh, requiring provably bounded staleness rather than merely higher fidelity. We present DT-Ops, a real-time operational DT for O-RAN scheduling control that maintains a streaming replica of the live network, continuously reconciled with the physical RAN, and screens each candidate xApp before deployment. We prove a worst-case bound on the DT's metrics-layer skew, so every rollout starts from bounded staleness. On that fresh DT, a drift calibrator preserves the replica's accuracy and a fidelity selector holds the loop inside the compute budget on commodity hardware. We implement DT-Ops on the POWDER testbed atop OpenAirInterface 5G New Radio, with one over-the-air UE and seven emulated UEs. Experiments confirm its freshness, fidelity, affordability, and safety.",
+        "summary_vi": "arXiv:2612.23383v1 Announce Type: new \nAbstract: O-RAN moves closed-loop control into xApps that operate on near-real-time timescales, where a flawed policy can degrade live key performance indicators",
+        "title": "DT-Ops: Freshness-Guaranteed Operational Digital Twins for Real-Time Open RAN Control"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.23400v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23400v1",
+        "link": "https://arxiv.org/abs/2612.23400",
+        "relevance": 3,
+        "source": "arXiv eess.SP (Signal Processing)",
+        "summary": "arXiv:2612.23400v1 Announce Type: new \nAbstract: Shear wave elastography (SWE) employs acoustic radiation force to generate mechanical waves, whose propagation is tracked to estimate their speed and quantify tissue stiffness. However, the small displacements associated with shear wave propagation can limit measurement signal-to-noise ratio (SNR), thereby compromising the accuracy and precision of shear wave speed estimates. Here, we introduce patterned acoustic intensity distributions~(PAIDs), for designing acoustic radiation force fields with geometries that extend beyond conventional focused push beams. First, field generation is modeled as a linear operator, whose singular modes are used to define complementary metrics of target-field attainability and effort. We then use this framework to design a curved acoustic push field intended to focus shear waves, and develop a regularized optimization procedure to synthesize transmit waveforms for its realization. Simulations demonstrated the tradeoff between field fidelity and achievable amplitude, and that a balanced field design increases shear wave particle velocity relative to conventional focusing and limits off-target effects. The optimized field was implemented on a programmable ultrasound system and evaluated experimentally for SWE. In tissue-mimicking inclusions, the curved PAID push increased shear-wave amplitude and improved contrast-to-noise ratio from 8.6 to 12.2 dB, with reduced variability in shear-wave speed estimates. These results demonstrate that explicitly designing the spatial distribution of acoustic radiation force provides a means of controlling subsequent shear-wave propagation and offers a general framework for improving SWE measurements using conventional diagnostic arrays.",
+        "summary_vi": "arXiv:2612.23400v1 Announce Type: new \nAbstract: Shear wave elastography (SWE) employs acoustic radiation force to generate mechanical waves, whose propagation is tracked to estimate their speed and q",
+        "title": "Patterned Acoustic Intensity Distributions Towards In Situ Shear Wave Focusing"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
     "oai:arXiv.org:2612.23462v1": {
       "entry": {
         "category": "research",
@@ -2425,6 +2854,71 @@
         "title": "An Empirical Study of Optimization-Type-Aware Test Generation for Compiler Fault Localization"
       },
       "first_seen": "2026-12-16T09:39:30.930043+00:00"
+    },
+    "oai:arXiv.org:2612.23515v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23515v1",
+        "link": "https://arxiv.org/abs/2612.23515",
+        "relevance": 3,
+        "source": "arXiv eess.SP (Signal Processing)",
+        "summary": "arXiv:2612.23515v1 Announce Type: new \nAbstract: This paper trains the gates of fast-transform circuits and uses the resulting unitary transforms as sparsifying bases for tensor completion. Algebraic signal processing derives fast algorithms, of complexity $O(N\\log N)$ for size $N$, for classical transforms such as the discrete Fourier and cosine transforms. Written on the binary digits of the index, such an algorithm is a quantum circuit, a product of $2\\times2$ and $4\\times4$ unitary gates; keeping the arrangement and training the gates gives a unitary transform with $O(\\log^2N)$ parameters. Two arrangements are studied, those of the discrete Fourier transform and of the type-IV discrete cosine transform, on resting-state functional magnetic resonance imaging scans, four-way tensors. A scan is modeled as sparse under one such transform per mode, and iterative hard thresholding fills its missing entries with no further regularizer. The gates are unfrozen in stages: first the angles of the controlled-phase gates, then every gate. Each transform is trained once, on five subjects of a dataset, by alternating minimization with closed-form updates or, for the angles, by Adam, and is applied unchanged to unseen subjects. Every method runs on the same masks at an operating point chosen without the ground truth. On two spatially smoothed datasets, every trained circuit completes unseen subjects better than the untrained one. With three tenths or half of the entries observed, the best circuit matches or leads every low-rank model and a supervised 3-D U-Net; with one tenth, a low-rank model with a smoothness prior leads, as does the U-Net on one dataset.",
+        "summary_vi": "arXiv:2612.23515v1 Announce Type: new \nAbstract: This paper trains the gates of fast-transform circuits and uses the resulting unitary transforms as sparsifying bases for tensor completion. Algebraic ",
+        "title": "Unfreezing Fast Transforms: Trainable Quantum Circuits for Tensor Completion"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.23545v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23545v1",
+        "link": "https://arxiv.org/abs/2612.23545",
+        "relevance": 3,
+        "source": "arXiv eess.SP (Signal Processing)",
+        "summary": "arXiv:2612.23545v1 Announce Type: new \nAbstract: Artificial intelligence-radio access network (AI-RAN) systems operating directly on in-phase/quadrature (I/Q) symbols are typically trained under fixed statistical assumptions, most notably under additive white Gaussian noise (AWGN). In practical deployments, however, wireless channels and radio frequency (RF) hardware exhibit diverse, environment-dependent distortion statistics that cannot be captured by a single training distribution. AI-generated symbols are also model-dependent and opaque, introducing uncertainty in RF front-end design. This article argues that AI-RAN requires an abstraction layer, analogous to an operating system in computing, that mediates between black-box AI models and heterogeneous wireless channels. We propose a waveform-level abstraction framework that regularizes both signal and error statistics at the AI-RF interface. Specifically, we identify distinct waveform-design requirements for AI-native systems and develop corresponding principles for regularizing model-dependent signal statistics and deployment-dependent errors. This framework suggests a path toward train-once, deploy-broadly operation through a standardized statistical interface, supported by over-the-air experiments, and positions waveform design as an architectural tool for robust, portable, and scalable AI-native wireless systems.",
+        "summary_vi": "arXiv:2612.23545v1 Announce Type: new \nAbstract: Artificial intelligence-radio access network (AI-RAN) systems operating directly on in-phase/quadrature (I/Q) symbols are typically trained under fixed",
+        "title": "Waveforms as an Operating System: A Signal-Channel Abstraction for AI-RAN"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.23559v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23559v1",
+        "link": "https://arxiv.org/abs/2612.23559",
+        "relevance": 3,
+        "source": "arXiv cs.AR (Computer Architecture)",
+        "summary": "arXiv:2612.23559v1 Announce Type: new \nAbstract: GPU developments have seen a trend of adding more resources each generation, with recent designs leaning heavily toward AI-specific features. However, the same chip still serves diverse workloads including scientific computing, finance, graphics, and other domains with very different hardware demands, bringing severe market contention as AI buyers exhaust the supply. While product differentiation attempts to address this tension, current industry practices are mostly ad-hoc or rely on features targeting specific workloads.\n Our key insight is that GPU workloads have distinct demands on generic hardware resources, making product differentiation generalizable without tuning workload-specific features. We characterize representative GPU workloads on three resources: compute capability, DRAM bandwidth, and cache bandwidth, and search for each workload's triple point, the minimal hardware configuration that preserves close-to-original performance, visualized as a 3D vector. Triple points show workloads' distinct bottlenecks and are consistent across input variations. We further propose an extended-roofline analytical performance model for regular throughput workloads, validated against simulation, which directly derives triple points and enables large-scale, cross-workload analyses that are infeasible to simulate.\n Building on the characterization, we present Differential Architecture, a bottom-up GPU design methodology for tuning the mix of generic resources for product differentiation. We formulate the problem as a constrained optimization on the 3D bottleneck space, with case studies on compute- vs. memory-bound workloads, and show how the implications can improve manufacturing yield with defect-aware floor planning.",
+        "summary_vi": "arXiv:2612.23559v1 Announce Type: new \nAbstract: GPU developments have seen a trend of adding more resources each generation, with recent designs leaning heavily toward AI-specific features. However, ",
+        "title": "Differential Architecture: A Workload Characterization-Driven Approach to GPU Product Differentiation"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.23576v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23576v1",
+        "link": "https://arxiv.org/abs/2612.23576",
+        "relevance": 3,
+        "source": "arXiv cs.AR (Computer Architecture)",
+        "summary": "arXiv:2612.23576v1 Announce Type: new \nAbstract: The performance of an optical neural network (ONN) is set not only by its trained parameters but also by its physical configuration-the number, size, and arrangement of its optical elements. Because the capacity of a configuration becomes known only after costly full-wave training, configurations are still chosen largely by trial and error. Here, we present Information-geometric Design Exploration and Assessment (IDEA), a framework that uses the Fisher information of the ONN output distribution to guide design both before and after training. Before training, the effective dimension of the Fisher spectrum quantifies how many distinguishable output responses a configuration supports, so that candidate configurations can be ranked without being trained. After training, pixel-level Fisher scores locate redundant elements that can be physically removed without retraining. In metasurface-based scattering ONNs, effective dimension anticipates how trained accuracy depends on pixel size and parameter count, including the onset of diminishing returns, at less than 5% of the runtime of one training epoch. At a 30% pruning ratio, Fisher-guided pruning retains 90% Iris classification accuracy, compared with 55% for random pruning. Fabricated silicon photonic classifiers, including pruned devices, validate both stages experimentally. IDEA thus shifts ONN design from train-and-compare toward assess-then-train.",
+        "summary_vi": "arXiv:2612.23576v1 Announce Type: new \nAbstract: The performance of an optical neural network (ONN) is set not only by its trained parameters but also by its physical configuration-the number, size, a",
+        "title": "Information geometry for training-free screening and retraining-free pruning of optical neural networks"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.23665v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23665v1",
+        "link": "https://arxiv.org/abs/2612.23665",
+        "relevance": 3,
+        "source": "arXiv cs.AR (Computer Architecture)",
+        "summary": "arXiv:2612.23665v1 Announce Type: new \nAbstract: Learned physical-design predictors are scored by accuracy, but flows act on them through decisions with error rates to budget. Conformal prediction and risk control bound such rates in finite samples, but only over exchangeable units, which in physical-design data are neither samples nor tool runs. Samples form exact-duplicate clusters: on CircuitNet-N14, sample-level calibration of a high-capacity regressor covers new placements at 0.505 instead of 0.90, near the leakage lower bound (0.480). Design families are few: a family-max rule over K exchangeable families unseen in training certifies a new family with confidence at most K/(K+1), and on held-out designs only in-design recalibration restored the interval coverage of trained predictors. A label is a distribution: under +/-0.5% clock-period perturbations of fourteen OpenROAD designs, the standard deviation of worst negative slack is 1.1-9.2 times that of the period. We define (tau, alpha) label-distribution coverage and a multi-draw calibration that certifies it. Calibrated on these designs, 16 perturbed runs each, with two parameter-free predictors, it certifies (0.75,0.1) for a new design exchangeable with them (threshold: the largest of 14 unit scores), whereas calibration on run averages reaches content 0.75 for slack on only 7 of 14 held-out designs. On 43,200 seed-randomized routing runs that emulate the effect, it meets its target on every counting basis, while single-draw calibration falls below it when units hold one input and draw-averaged calibration on every basis. ConformalEDA holds the per-design false-negative rate of congestion hotspots at 0.091 on CircuitNet-N14 and the false-abort rate at 0.088 in a research flow, against 0.1 budgets.",
+        "summary_vi": "arXiv:2612.23665v1 Announce Type: new \nAbstract: Learned physical-design predictors are scored by accuracy, but flows act on them through decisions with error rates to budget. Conformal prediction and",
+        "title": "ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
     },
     "oai:arXiv.org:2612.23814v1": {
       "entry": {
@@ -2451,6 +2945,19 @@
         "title": "Decoupling the Unix Dynamic Linker from the C Library"
       },
       "first_seen": "2026-12-16T09:39:30.930043+00:00"
+    },
+    "oai:arXiv.org:2612.23874v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.23874v1",
+        "link": "https://arxiv.org/abs/2612.23874",
+        "relevance": 3,
+        "source": "arXiv cs.NI (Computer Networking)",
+        "summary": "arXiv:2612.23874v1 Announce Type: new \nAbstract: Silent command input can achieve hands-free control on smart glasses, serving as an important alternative to voice commands when speaking is annoying or may reveal private information. In this paper, we investigate whether the glasses' built-in inertial measurement unit (IMU) can recognize silently mouthed commands, despite its distance from the articulators and the weak motion cues reaching the glasses' frame. Inspired by the theoretical perspective in articulatory phonology and empirical observations, we propose HushCast, a novel silent command recognition system for commercial smart glasses. HushCast models a command as a sequence of motion intervals. It uses two-stage segmentation to locate these intervals and combines axis-weighted waveform and spectral representations with motion statistics within and across intervals. Our preliminary analysis suggests that local motion patterns vary with word context and that their energy spans multiple frequency bands. We implement HushCast on commercial smart glasses and evaluate it on 15,600 recordings from 35 participants, covering separate English and Mandarin command sets with 12 and 10 commands, respectively. With a separate model trained for each participant, HushCast achieves a mean Top-1 accuracy of 95.2 $\\pm$ 2.4% for English and 95.2 $\\pm$ 2.8% for Mandarin. Moreover, HushCast takes approximately 164-188 ms to process a recorded input on-device, excluding acquisition. These results demonstrate that, under the evaluated conditions, motion captured by a commercial glasses frame contains sufficient information to recognize the tested silent commands.",
+        "summary_vi": "arXiv:2612.23874v1 Announce Type: new \nAbstract: Silent command input can achieve hands-free control on smart glasses, serving as an important alternative to voice commands when speaking is annoying o",
+        "title": "Can your glasses \"hear\" your silently mouthed commands?"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
     },
     "oai:arXiv.org:2612.23904v1": {
       "entry": {
@@ -2490,6 +2997,110 @@
         "title": "PACE: PCIe Arbitration for Co-located GPU Execution"
       },
       "first_seen": "2026-12-16T09:39:30.930043+00:00"
+    },
+    "oai:arXiv.org:2612.24012v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.24012v1",
+        "link": "https://arxiv.org/abs/2612.24012",
+        "relevance": 3,
+        "source": "arXiv cs.PF (Performance)",
+        "summary": "arXiv:2612.24012v1 Announce Type: cross \nAbstract: Interconnect provisioning is a first-order design problem for prefill/decode-disaggregated Mixture-of-Experts (MoE) serving, yet aggregate communication costs do not identify the limiting resource or the optimization that addresses it. We introduce boundness, a per-node attribution of wall-clock time to compute, memory, network transmission, network latency, and synchronization. A trace-driven discrete-event fabric simulator computes this attribution using published microbenchmarks, with wafer router measurements as a reference and checks against production deployments. We replay DeepSeek-V3 decode from a System-on-Wafer (SoW) network-on-chip (NoC) to rack-, pod-, and cluster-scale networks, and four additional MoE models on the SoW. The attribution yields an accounting law with three levers for fabric sizing. Replicating the always-on shared expert removes a structural serialization bottleneck. Dispatch choice affects transmission time; we compare point-to-point all-to-all, all-gather, and router-level multicast. Speculative decoding amortizes the latency term over the mean accepted length. Bandwidth sensitivity depends on batch size: small batches gain little from wider links, while large batches benefit until memory limits performance, spanning 2.0 to 167 ktoken/s on one 2\\,TB/s SoW fabric. MoE layers dominate fabric time, identifying where interconnect improvements can reduce decode time.",
+        "summary_vi": "arXiv:2612.24012v1 Announce Type: cross \nAbstract: Interconnect provisioning is a first-order design problem for prefill/decode-disaggregated Mixture-of-Experts (MoE) serving, yet aggregate communicat",
+        "title": "Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.24123v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.24123v1",
+        "link": "https://arxiv.org/abs/2612.24123",
+        "relevance": 3,
+        "source": "arXiv cs.NI (Computer Networking)",
+        "summary": "arXiv:2612.24123v1 Announce Type: new \nAbstract: As AI models scale to nearly trillions of parameters, distributed training has become increasingly communication-bound, requiring terabits of bandwidth per accelerator. Circuit-switching has emerged as a cost-feasible way to meet these bandwidth demands, especially since AI training induces predictable traffic. Existing circuit-switched designs therefore configure circuits to match the workload, but are constrained by the number of circuits available at each accelerator, requiring significant optimization overhead.\n We take the opposite position, presenting the first systematic evaluation of oblivious reconfigurable networks (ORNs) -- which cycle through a fixed, workload-independent circuit schedule -- for modern training workloads. Using packet-level simulations of training for several recent models, we show that a round-robin circuit schedule with two-hop Valiant load balancing matches or outperforms workload-optimized designs. Despite being completely oblivious to traffic, this design improves cost efficiency over both traditional packet-switched and existing circuit-switched network designs. We base our evaluations on a practically demonstrated circuit reconfiguration delay of microseconds, showing that a simple, oblivious reconfigurable network can provide an efficient and deployable alternative to complex workload-tailored designs. We develop a performance model explaining our results, highlighting key advantages and bottlenecks compared to existing designs.",
+        "summary_vi": "arXiv:2612.24123v1 Announce Type: new \nAbstract: As AI models scale to nearly trillions of parameters, distributed training has become increasingly communication-bound, requiring terabits of bandwidth",
+        "title": "Obliviousness is Bliss"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.24169v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.24169v1",
+        "link": "https://arxiv.org/abs/2612.24169",
+        "relevance": 3,
+        "source": "arXiv cs.PL (Programming Languages)",
+        "summary": "arXiv:2612.24169v1 Announce Type: new \nAbstract: Large language model (LLM) agents can assist mathematical research, but their ability to prove theorems about programming language type systems is less well understood. Mathematics competitions and well-known open problems provide common benchmarks for evaluating agents. Type-system research lacks a similarly established collection of proof problems. We introduce PL-Bench, a benchmark of 100 tasks covering 145 theorems drawn from the Rocq artifacts of type-system papers published over the past decade. Each task supplies the authors' definitions and theorem statements and requires mechanized proofs. The tasks range from type safety to the correctness of algorithms used in proof-assistant kernels. With five hours per task, four of five agents solved at least 90 tasks, and GPT-6.2 Astra solved 99. Each of these four agents used fewer lines of proof code than the original authors on over 80% of its solved tasks. GPT-6.2 Sol solved more tasks in Rocq and Lean 4 than in Isabelle/HOL. Across five variable-binding encodings in Rocq, Sol generally found proofs fastest with the locally nameless representation or de Bruijn indices. These results show that once researchers specify a type system and its intended properties, they can delegate most of the formal proof work to leading LLM agents. We release the benchmark tasks and evaluation code at https://github.com/zzhisthebest/PL-Benchmark.",
+        "summary_vi": "arXiv:2612.24169v1 Announce Type: new \nAbstract: Large language model (LLM) agents can assist mathematical research, but their ability to prove theorems about programming language type systems is less",
+        "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.24384v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.24384v1",
+        "link": "https://arxiv.org/abs/2612.24384",
+        "relevance": 3,
+        "source": "arXiv cs.NI (Computer Networking)",
+        "summary": "arXiv:2612.24384v1 Announce Type: new \nAbstract: Open Radio Access Network (O-RAN) is an open, flexible architecture with standardized non-aggregated interoperable interfaces. In O-RAN, extended applications (xApps) are deployed within the RAN intelligent controller for various network optimizations. However, these xApps can create conflicts due to different and opposing optimization objectives, affecting network performance and stability. Traditional learning-based models and statistical methods used for conflict detection incur high computational overhead, making them practically challenging to dynamically use within the strict real-time budget of O-RAN. In contrast, this work presents PolyCoD, an efficient, scalable, two-phase conflict detection technique that models relationships among xApps, their associated parameters, and KPIs using hypergraph and graph structures, and performs matrix operations to detect and classify direct, indirect, and implicit conflicts at runtime. To the best of our knowledge, it is the first work to achieve polynomial-time complexity for detecting all three types of conflict; thus, it is highly practical for real-time O-RAN deployment. PolyCoD is implemented in both Python and MATLAB, with a 5G Toolbox-based real-time setup for exhaustive evaluation and validation. The scalability is tested with large-scale network sizes. Experimental results demonstrate that PolyCoD provides better conflict detection capability while significantly reducing runtime compared to existing methods. Thus, it establishes its efficacy and applicability in real-time, dynamic, large-scale O-RAN environments, supporting a dependable design.",
+        "summary_vi": "arXiv:2612.24384v1 Announce Type: new \nAbstract: Open Radio Access Network (O-RAN) is an open, flexible architecture with standardized non-aggregated interoperable interfaces. In O-RAN, extended appli",
+        "title": "PolyCoD: A Polynomial-Time Holistic Approach for Conflict Detection in Open RAN"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.24412v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.24412v1",
+        "link": "https://arxiv.org/abs/2612.24412",
+        "relevance": 3,
+        "source": "arXiv cs.OS (Operating Systems)",
+        "summary": "arXiv:2612.24412v1 Announce Type: cross \nAbstract: Orthogonal persistence, migration of running processes across machines and processor architectures, live reoptimization, dynamic software upgrades and security based on fine-grained capabilities---these features have each been separately achieved before through heroic engineering. I argue that a reflective architecture can automatically provide all these features together to every program, thereby significantly simplifying software development. To describe this architecture, I distinguish three well-defined axes of reflection often conflated under the prefix \"meta\": evaluation stages (ante/post: what prepares a computation), implementation layers (hypo/hyper: what implements it), and control planes (back/front: who controls it). I introduce a general concept of migration, wherein a back-computation changes its front-computation's hypo-computation while preserving observable behavior. Not only can back-computations and migration provide the features listed above, but they can also enable a much safer division of authority between components than libraries do, improve performance and flexibility compared to service-oriented architecture, and empower users to adapt and control their own computations in ways unforeseen by the original programmers. I outline formal concepts of observability and faithful implementation on which the system's soundness rests, and explain why AI-generated code checked with formal methods makes such systems newly affordable, and newly necessary. Finally, I propose Bagatelle, a deliberately minimal prototype, to answer the question: can a computation be interrupted at an arbitrary point under one implementation and resumed under a very different one, with mechanically checked guarantees? Join me in building it to find out.",
+        "summary_vi": "arXiv:2612.24412v1 Announce Type: cross \nAbstract: Orthogonal persistence, migration of running processes across machines and processor architectures, live reoptimization, dynamic software upgrades an",
+        "title": "Creators, Turtles and Puppeteers: Three Axes of Runtime Reflection for Simpler, Safer Computing"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.24427v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.24427v1",
+        "link": "https://arxiv.org/abs/2612.24427",
+        "relevance": 3,
+        "source": "arXiv cs.NI (Computer Networking)",
+        "summary": "arXiv:2612.24427v1 Announce Type: new \nAbstract: Interpreting packet captures involves manually selecting protocol views, inspecting fields, and correlating packets, a process that becomes increasingly impractical as alert volumes grow. We present an on-premises agentic pipeline that translates natural-language analysis intents into actionable insights, grounded in auditable packet-level evidence. An analyst submits a query through a chat interface, where an agent orchestrator directs a locally hosted LLM to invoke Model Context Protocol (MCP) tools and follow a skill that specifies how to locate the capture and select relevant views. The tools apply predefined, protocol-specific Wireshark display filters, preventing the model from generating filters or accessing raw packet bytes, while the server independently logs every tool invocation, decoupled from the model's textual output. In an evaluation comprising five questions about an Nmap scan capture, the model selected the expected views in all cases, producing three correct answers, one partially correct answer, and one incorrect answer, with the errors attributable to reasoning rather than filtering. The code and evaluation questions are publicly available.",
+        "summary_vi": "arXiv:2612.24427v1 Announce Type: new \nAbstract: Interpreting packet captures involves manually selecting protocol views, inspecting fields, and correlating packets, a process that becomes increasingl",
+        "title": "From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.24808v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.24808v1",
+        "link": "https://arxiv.org/abs/2612.24808",
+        "relevance": 3,
+        "source": "arXiv cs.PL (Programming Languages)",
+        "summary": "arXiv:2612.24808v1 Announce Type: new \nAbstract: Analyzing performance properties in distributed systems is challenging, because probabilistic behavior and asynchronous concurrency is common. Existing approaches for modeling and analyzing these systems target narrow classes of properties, give approximate rather than sound guarantees, or do not scale to realistic systems. We present TOPSPIN, a probabilistic, asynchronous choreographic language for modeling and analyzing networked protocols. Channel distributions, which can be derived from measurements or models, describe the latency and other properties of the channels between participants. We develop an analysis pipeline that extracts relevant behavior as a probabilistic term, from which we compute a full distribution describing the system's behavior using one of three probabilistic inference backends: exact inference, Monte Carlo sampling, and an abstract interpreter. We evaluate TOPSPIN on benchmarks from prior work, case studies from the distributed systems literature, and two hidden communication systems. Our results suggest that TOPSPIN is capable of checking important performance properties for many practical distributed systems.",
+        "summary_vi": "arXiv:2612.24808v1 Announce Type: new \nAbstract: Analyzing performance properties in distributed systems is challenging, because probabilistic behavior and asynchronous concurrency is common. Existing",
+        "title": "TOPSPIN: A Domain-Specific Choreographic Language for Performance Analysis of Distributed Systems"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
+    },
+    "oai:arXiv.org:2612.24828v1": {
+      "entry": {
+        "category": "research",
+        "id": "oai:arXiv.org:2612.24828v1",
+        "link": "https://arxiv.org/abs/2612.24828",
+        "relevance": 3,
+        "source": "arXiv cs.PL (Programming Languages)",
+        "summary": "arXiv:2612.24828v1 Announce Type: new \nAbstract: This work examines the problem of modelling type theory in type theory, in a way that is extensible, and how one can go about proving that a universe of types has certain algebraic structures.\n In doing so, we break the problem into three the following parts:\n (1) Using category theory to express generic sufficient criteria for when well-founded induction can be used to show an object has some algebraic structure\n (2) Using descriptions of inductive recursive datatypes to make a sized notion of Universe \\`a la Tarski Tarski, and showing that this makes it a candidate for the generic construction in (1).",
+        "summary_vi": "arXiv:2612.24828v1 Announce Type: new \nAbstract: This work examines the problem of modelling type theory in type theory, in a way that is extensible, and how one can go about proving that a universe o",
+        "title": "Expanding Universes \\`a la Tarski"
+      },
+      "first_seen": "2026-12-16T16:20:39.787521+00:00"
     },
     "oai:arXiv.org:2612.25078v1": {
       "entry": {
@@ -2596,7 +3207,6 @@
     "https://lwn.net/Articles/1113837/": "2026-12-14T23:29:49.435309+00:00",
     "https://lwn.net/Articles/1114183/": "2026-12-15T15:47:07.820214+00:00",
     "https://lwn.net/Articles/1114207/": "2026-12-16T01:35:44.913053+00:00",
-    "https://rcrwireless.com/?p=436022": "2026-11-16T14:02:56.215796+00:00",
     "https://rcrwireless.com/?p=436031": "2026-11-17T04:12:42.219852+00:00",
     "https://rcrwireless.com/?p=436036": "2026-11-17T14:58:30.205439+00:00",
     "https://rcrwireless.com/?p=436039": "2026-11-17T14:58:30.205439+00:00",
@@ -2638,11 +3248,9 @@
     "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html": "2026-11-21T13:44:30.058649+00:00",
     "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html": "2026-11-24T05:32:34.180065+00:00",
     "https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html": "2026-11-18T14:37:51.704910+00:00",
-    "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html": "2026-11-16T14:02:56.215796+00:00",
     "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html": "2026-11-17T14:58:30.205439+00:00",
     "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html": "2026-11-21T13:44:30.058649+00:00",
     "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html": "2026-11-21T02:51:34.761374+00:00",
-    "https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html": "2026-11-16T14:02:56.215796+00:00",
     "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html": "2026-11-20T14:27:51.458269+00:00",
     "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html": "2026-11-19T02:51:55.687950+00:00",
     "https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html": "2026-11-19T14:54:20.761013+00:00",
@@ -2689,7 +3297,6 @@
     "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html": "2026-11-19T14:54:20.761013+00:00",
     "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html": "2026-11-18T03:11:30.700802+00:00",
     "https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html": "2026-11-17T14:58:30.205439+00:00",
-    "https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html": "2026-11-16T14:02:56.215796+00:00",
     "https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html": "2026-11-21T02:51:34.761374+00:00",
     "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html": "2026-11-19T14:54:20.761013+00:00",
     "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html": "2026-11-21T13:44:30.058649+00:00",
@@ -2793,8 +3400,6 @@
     "https://www.cnx-software.com/?p=179681": "2026-11-17T14:58:30.205439+00:00",
     "https://www.cnx-software.com/?p=179743": "2026-11-17T14:58:30.205439+00:00",
     "https://www.cnx-software.com/?p=179813": "2026-11-23T16:30:34.139091+00:00",
-    "https://www.cnx-software.com/?p=179841": "2026-11-16T14:02:56.215796+00:00",
-    "https://www.cnx-software.com/?p=179937": "2026-11-16T14:02:56.215796+00:00",
     "https://www.cnx-software.com/?p=179979": "2026-11-23T16:30:34.139091+00:00",
     "https://www.cnx-software.com/?p=179987": "2026-11-25T16:06:44.747920+00:00",
     "https://www.cnx-software.com/?p=179991": "2026-11-18T14:37:51.704910+00:00",
@@ -2893,10 +3498,8 @@
     "https://www.phoronix.com/news/FreeBSD-Desktop-Install-15.3": "2026-11-18T03:11:30.700802+00:00",
     "https://www.phoronix.com/news/FreeDesktop.org-Redesigned-2026": "2026-11-21T13:44:30.058649+00:00",
     "https://www.phoronix.com/news/FreeRDP-3.34-Released": "2026-11-30T17:33:03.284750+00:00",
-    "https://www.phoronix.com/news/GCC-Native-AArch64-Darwin-Patch": "2026-11-16T14:02:56.215796+00:00",
     "https://www.phoronix.com/news/GNOME-AMD-Content-Adaptive": "2026-11-21T02:51:34.761374+00:00",
     "https://www.phoronix.com/news/GNOME-Moose-1.0": "2026-12-06T14:42:48.092793+00:00",
-    "https://www.phoronix.com/news/GNU-Gawk-5.4.2": "2026-11-16T14:02:56.215796+00:00",
     "https://www.phoronix.com/news/GNU-Linux-Libre-VIA-VT6656": "2026-11-25T16:06:44.747920+00:00",
     "https://www.phoronix.com/news/Git-2.98-rc0": "2026-12-01T10:14:39.273724+00:00",
     "https://www.phoronix.com/news/GnuPG-GPGME-Critical": "2026-11-21T02:51:34.761374+00:00",
@@ -3035,7 +3638,6 @@
     "https://www.phoronix.com/review/system76-thelio-prime": "2026-11-21T02:51:34.761374+00:00",
     "https://www.phoronix.com/review/ubuntu-2610-dell-xps-14": "2026-11-24T16:28:10.327988+00:00",
     "https://www.phoronix.com/review/windows-linux-zbook-g1a-2026": "2026-12-08T17:15:49.628803+00:00",
-    "https://www.reddit.com/r/embedded/t3_1xxp07o": "2026-11-16T14:02:56.215796+00:00",
     "https://www.reddit.com/r/embedded/t3_1xxqxn4": "2026-11-17T04:12:42.219852+00:00",
     "https://www.reddit.com/r/embedded/t3_1xxuoll": "2026-11-17T04:12:42.219852+00:00",
     "https://www.reddit.com/r/embedded/t3_1xxxful": "2026-11-17T04:12:42.219852+00:00",
@@ -3100,7 +3702,6 @@
     "oai:arXiv.org:2603.17803v2": "2026-12-10T21:24:17.218742+00:00",
     "oai:arXiv.org:2603.22463v2": "2026-11-27T03:51:03.263031+00:00",
     "oai:arXiv.org:2604.10769v2": "2026-12-11T22:27:08.149940+00:00",
-    "oai:arXiv.org:2605.01140v2": "2026-11-16T14:02:56.215796+00:00",
     "oai:arXiv.org:2605.18688v3": "2026-12-02T00:27:35.064072+00:00",
     "oai:arXiv.org:2605.23031v2": "2026-11-19T02:51:55.687950+00:00",
     "oai:arXiv.org:2605.23918v2": "2026-12-02T00:27:35.064072+00:00",
@@ -3127,7 +3728,6 @@
     "oai:arXiv.org:2609.34818v3": "2026-11-25T16:06:44.747920+00:00",
     "oai:arXiv.org:2609.37233v2": "2026-11-21T02:51:34.761374+00:00",
     "oai:arXiv.org:2610.02676v3": "2026-12-09T06:09:26.168823+00:00",
-    "oai:arXiv.org:2610.12654v2": "2026-11-16T14:02:56.215796+00:00",
     "oai:arXiv.org:2610.36564v2": "2026-12-10T21:24:17.218742+00:00",
     "oai:arXiv.org:2610.36669v2": "2026-12-05T03:06:21.406582+00:00",
     "oai:arXiv.org:2610.37307v2": "2026-12-09T19:30:00.660387+00:00",
@@ -3140,40 +3740,17 @@
     "oai:arXiv.org:2611.11739v2": "2026-11-18T14:37:51.704910+00:00",
     "oai:arXiv.org:2611.11739v3": "2026-12-09T06:09:26.168823+00:00",
     "oai:arXiv.org:2611.14102v2": "2026-11-23T16:30:34.139091+00:00",
-    "oai:arXiv.org:2611.17526v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17565v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17587v1": "2026-11-16T14:02:56.215796+00:00",
     "oai:arXiv.org:2611.17621v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.17634v1": "2026-11-17T04:12:42.219852+00:00",
-    "oai:arXiv.org:2611.17666v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17672v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17673v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17737v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17753v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17756v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17779v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17785v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17798v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17803v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17817v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17824v1": "2026-11-16T14:02:56.215796+00:00",
     "oai:arXiv.org:2611.17826v1": "2026-11-17T04:12:42.219852+00:00",
-    "oai:arXiv.org:2611.17827v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17850v1": "2026-11-16T14:02:56.215796+00:00",
     "oai:arXiv.org:2611.17865v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.17898v1": "2026-11-17T04:12:42.219852+00:00",
-    "oai:arXiv.org:2611.17908v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.17924v1": "2026-11-16T14:02:56.215796+00:00",
     "oai:arXiv.org:2611.17953v1": "2026-11-17T04:12:42.219852+00:00",
-    "oai:arXiv.org:2611.17989v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.18013v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.18030v1": "2026-11-16T14:02:56.215796+00:00",
     "oai:arXiv.org:2611.18030v2": "2026-12-02T17:01:49.706687+00:00",
     "oai:arXiv.org:2611.18036v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.18039v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.18055v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.18069v1": "2026-11-17T04:12:42.219852+00:00",
-    "oai:arXiv.org:2611.18075v1": "2026-11-16T14:02:56.215796+00:00",
     "oai:arXiv.org:2611.18111v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.18127v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.18132v1": "2026-11-17T04:12:42.219852+00:00",
@@ -3185,8 +3762,6 @@
     "oai:arXiv.org:2611.18205v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.18275v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.18459v1": "2026-11-17T04:12:42.219852+00:00",
-    "oai:arXiv.org:2611.18476v1": "2026-11-16T14:02:56.215796+00:00",
-    "oai:arXiv.org:2611.18517v1": "2026-11-16T14:02:56.215796+00:00",
     "oai:arXiv.org:2611.18523v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.18524v1": "2026-11-17T04:12:42.219852+00:00",
     "oai:arXiv.org:2611.18527v1": "2026-11-17T04:12:42.219852+00:00",
